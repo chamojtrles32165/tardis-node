@@ -10,13 +10,13 @@ import { EXCHANGES, EXCHANGE_CHANNELS_INFO } from './consts'
 import { parseAsUTCDate, wait } from './handy'
 import { WorkerMessage, WorkerJobPayload } from './worker'
 import { BinarySplitStream } from './binarysplit'
-import { DataType, MessageForDataType, Message, FilterForExchange, Exchange } from './types'
+import { DataType, MessageForDataType, Message, FilterForExchange, Exchange, Disconnect } from './types'
 import { createMapper } from './mappers'
 import { createRealTimeFeed } from './realtimefeeds'
 
-const debug = dbg('tardis-client')
+const debug = dbg('tardis')
 
-export class TardisClient {
+export class Tardis {
   private static _defaultOptions: Options = {
     endpoint: 'https://tardis.dev/api',
     cacheDir: path.join(os.tmpdir(), '.tardis-cache'),
@@ -26,7 +26,7 @@ export class TardisClient {
   private _options: Options
 
   constructor(options: Partial<Omit<Options, 'endpoint'>> = {}) {
-    this._options = { ...TardisClient._defaultOptions, ...options }
+    this._options = { ...Tardis._defaultOptions, ...options }
 
     debug('initialized with: %o', this._options)
   }
@@ -216,12 +216,12 @@ export class TardisClient {
     from,
     to,
     symbols,
-    returnDisconnectsAsUndefined = undefined,
+    withDisconnectMessages = undefined,
     dataTypes
   }: ReplayNormalizedOptions<T, U>): AsyncIterableIterator<
     T extends DataType
-      ? (U extends true ? MessageForDataType[T] | undefined : MessageForDataType[T])
-      : (U extends true ? Message | undefined : Message)
+      ? (U extends true ? MessageForDataType[T] | Disconnect : MessageForDataType[T])
+      : (U extends true ? Message | Disconnect : Message)
   > {
     let mapper = createMapper(exchange)
     // mappers assume that symbols are uppercased by default
@@ -246,6 +246,7 @@ export class TardisClient {
 
     // we need to apply filtering on the client as well as some of the exchanges may not provide server-side filtering (eg.bitfinex)
     const symbolsInclude = (symbol: string) => symbols === undefined || symbols.length === 0 || symbols.includes(symbol)
+    let previousLocalTimestamp: Date | undefined
 
     for await (const messageWithTimestamp of messages) {
       if (messageWithTimestamp === undefined) {
@@ -253,12 +254,18 @@ export class TardisClient {
         // lets create new mapper with clean state for 'new connection'
         mapper = createMapper(exchange)
 
-        // if flag returnDisconnectsAsUndefined is set yield undefined
-        if (returnDisconnectsAsUndefined === true) {
-          yield undefined as any
+        // if flag withDisconnectMessages is set, yield disconnect message
+        if (withDisconnectMessages === true && previousLocalTimestamp !== undefined) {
+          yield {
+            type: 'disconnect',
+            exchange,
+            localTimestamp: previousLocalTimestamp
+          } as any
         }
         continue
       }
+
+      previousLocalTimestamp = messageWithTimestamp.localTimestamp
 
       const mappedMessages = mapper.map(messageWithTimestamp.message, messageWithTimestamp.localTimestamp)
       if (!mappedMessages) {
@@ -309,12 +316,12 @@ export class TardisClient {
     exchange,
     symbols,
     timeoutIntervalMS = 10000,
-    returnDisconnectsAsUndefined = undefined,
+    withDisconnectMessages = undefined,
     dataTypes
   }: StreamNormalizedOptions<T, U>): AsyncIterableIterator<
     T extends DataType
-      ? (U extends true ? MessageForDataType[T] | undefined : MessageForDataType[T])
-      : (U extends true ? Message | undefined : Message)
+      ? (U extends true ? MessageForDataType[T] | Disconnect : MessageForDataType[T])
+      : (U extends true ? Message | Disconnect : Message)
   > {
     let mapper = createMapper(exchange)
     // mappers assume that symbols are uppercased by default
@@ -336,19 +343,26 @@ export class TardisClient {
       filters
     })
 
+    let previousLocalTimestamp: Date | undefined
+
     for await (const messageWithTimestamp of messages) {
       if (messageWithTimestamp === undefined) {
-        // we received undefined meaning Websocket disconnection when recording the data
+        // we received undefined meaning Websocket disconnection
         // lets create new mapper with clean state for 'new connection'
         mapper = createMapper(exchange)
 
-        // if flag returnDisconnectsAsUndefined is set yield undefined
-        if (returnDisconnectsAsUndefined === true) {
-          yield undefined as any
+        // if flag withDisconnectMessages is set, yield disconnect message
+        if (withDisconnectMessages === true && previousLocalTimestamp !== undefined) {
+          yield {
+            type: 'disconnect',
+            exchange,
+            localTimestamp: previousLocalTimestamp
+          } as any
         }
-
         continue
       }
+
+      previousLocalTimestamp = messageWithTimestamp.localTimestamp
 
       const mappedMessages = mapper.map(messageWithTimestamp.message, messageWithTimestamp.localTimestamp)
 
@@ -440,7 +454,7 @@ export type ReplayNormalizedOptions<T extends DataType | DataType[], U extends b
   exchange: Exchange
   dataTypes: T
   symbols?: string[]
-  returnDisconnectsAsUndefined?: U
+  withDisconnectMessages?: U
 }
 
 export type StreamOptions<T extends Exchange, U extends boolean = false> = {
@@ -455,7 +469,7 @@ export type StreamNormalizedOptions<T extends DataType | DataType[], U extends b
   dataTypes: T
   timeoutIntervalMS?: number
   symbols?: string[]
-  returnDisconnectsAsUndefined?: U
+  withDisconnectMessages?: U
 }
 
 export type ExchangeDetails<T extends Exchange> = {

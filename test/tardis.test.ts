@@ -1,51 +1,49 @@
-import { TardisClient, ReplayOptions, EXCHANGES, createMapper, DataType } from '../dist'
+import { Tardis, ReplayOptions, EXCHANGES, createMapper, DataType } from '../dist'
 
-const tardisClient = new TardisClient()
+const tardis = new Tardis()
 
-describe('client', () => {
+describe('tardis', () => {
   test('invalid args validation', async () => {
-    await expect(tardisClient.replay({ exchange: 'binance', from: 'sdf', to: 'dsf', filters: [] }).next()).rejects.toThrowError()
+    await expect(tardis.replay({ exchange: 'binance', from: 'sdf', to: 'dsf', filters: [] }).next()).rejects.toThrowError()
 
     await expect(
-      tardisClient.replay({ exchange: 'binances' as any, from: '2019-05-05 00:00', to: '2019-05-05 00:05', filters: [] }).next()
+      tardis.replay({ exchange: 'binances' as any, from: '2019-05-05 00:00', to: '2019-05-05 00:05', filters: [] }).next()
     ).rejects.toThrowError()
 
     await expect(
-      tardisClient.replay({ exchange: 'binance', from: '2019-06-05 00:00', to: '2019-05-05 00:05', filters: [] }).next()
+      tardis.replay({ exchange: 'binance', from: '2019-06-05 00:00', to: '2019-05-05 00:05', filters: [] }).next()
     ).rejects.toThrowError()
 
     await expect(
-      tardisClient.replay({ exchange: 'binance', from: '2019-06-05 00:00Z', to: '2019-05-05 00:05Z', filters: [] }).next()
+      tardis.replay({ exchange: 'binance', from: '2019-06-05 00:00Z', to: '2019-05-05 00:05Z', filters: [] }).next()
     ).rejects.toThrowError()
 
     await expect(
-      tardisClient
+      tardis
         .replay({ exchange: 'binance', from: '2019-04-05 00:00Z', to: '2019-05-05 00:05Z', filters: [{ channel: 'trades' as any }] })
         .next()
     ).rejects.toThrowError()
 
     await expect(
-      tardisClient.replay({ exchange: 'binance', from: 'sdf', to: 'dsf', filters: [], skipDecoding: true }).next()
+      tardis.replay({ exchange: 'binance', from: 'sdf', to: 'dsf', filters: [], skipDecoding: true }).next()
     ).rejects.toThrowError()
 
     await expect(
-      tardisClient
+      tardis
         .replay({ exchange: 'binances' as any, from: '2019-05-05 00:00', to: '2019-05-05 00:05', skipDecoding: true, filters: [] })
         .next()
     ).rejects.toThrowError()
 
     await expect(
-      tardisClient.replay({ exchange: 'binance', from: '2019-06-05 00:00', to: '2019-05-05 00:05', skipDecoding: true, filters: [] }).next()
+      tardis.replay({ exchange: 'binance', from: '2019-06-05 00:00', to: '2019-05-05 00:05', skipDecoding: true, filters: [] }).next()
     ).rejects.toThrowError()
 
     await expect(
-      tardisClient
-        .replay({ exchange: 'binance', from: '2019-06-05 00:00Z', to: '2019-05-05 00:05Z', skipDecoding: true, filters: [] })
-        .next()
+      tardis.replay({ exchange: 'binance', from: '2019-06-05 00:00Z', to: '2019-05-05 00:05Z', skipDecoding: true, filters: [] }).next()
     ).rejects.toThrowError()
 
     await expect(
-      tardisClient
+      tardis
         .replay({
           exchange: 'binance',
           from: '2019-04-05 00:00Z',
@@ -72,7 +70,7 @@ describe('client', () => {
         ]
       }
 
-      const bitmexDataFeedMessages = tardisClient.replay(replayOptions)
+      const bitmexDataFeedMessages = tardis.replay(replayOptions)
       const receivedMessages = []
       const receivedTimestamps = []
 
@@ -85,7 +83,7 @@ describe('client', () => {
       expect(receivedTimestamps).toMatchSnapshot('bitmex-received-timestamps')
 
       // perfrom the same test but get raw feed and decode here manually
-      const bitmexDataFeedRawMessages = tardisClient.replay({ ...replayOptions, skipDecoding: true })
+      const bitmexDataFeedRawMessages = tardis.replay({ ...replayOptions, skipDecoding: true })
       const receivedMessagesOfRawFeed = []
       const receivedTimestampsOfRawFeed = []
 
@@ -103,7 +101,7 @@ describe('client', () => {
   test(
     'replays raw Coinbase data feed for 1st of Jun 2019 (ZEC-USDC trades)',
     async () => {
-      const coinbaseDataFeedMessages = tardisClient.replay({
+      const coinbaseDataFeedMessages = tardis.replay({
         exchange: 'coinbase',
         from: '2019-06-01',
         to: '2019-06-01 02:00',
@@ -132,7 +130,7 @@ describe('client', () => {
   test(
     'replays raw Binance data feed for 1st of Jun 2019 (batpax trades)',
     async () => {
-      const binanceDataFeedMessages = tardisClient.replay({
+      const binanceDataFeedMessages = tardis.replay({
         exchange: 'binance',
         from: '2019-06-01',
         to: '2019-06-01 02:00',
@@ -159,7 +157,7 @@ describe('client', () => {
   )
 
   test('unauthorizedAccess', async () => {
-    const dataFeedWithUnautorizedAccesss = tardisClient.replay({
+    const dataFeedWithUnautorizedAccesss = tardis.replay({
       exchange: 'binance',
       from: '2019-05-01 23:00',
       to: '2019-05-02 00:06',
@@ -185,28 +183,37 @@ describe('client', () => {
     'replays normalized data for each supported exchange',
     async () => {
       for (const exchange of EXCHANGES) {
-        const exchangeDetails = await tardisClient.getExchangeDetails(exchange)
-        const from = new Date(exchangeDetails.availableSymbols[0].availableSince)
+        const exchangeDetails = await tardis.getExchangeDetails(exchange)
+
+        exchangeDetails.availableSymbols.sort((a, b) => (a.id < b.id ? 1 : -1))
+        const validPrefixes = ['btc', 'xbt', 'pi_']
+        const availableSymbols = exchangeDetails.availableSymbols.filter(s =>
+          validPrefixes.some(p => s.id.toLocaleLowerCase().startsWith(p))
+        )
+
+        const from = new Date(availableSymbols[0].availableSince)
         from.setUTCMonth(from.getUTCMonth() + 1)
         from.setUTCDate(1)
         const to = new Date(from)
         to.setUTCDate(2)
         const dataTypes: DataType[] = createMapper(exchange).supportedDataTypes as any
 
-        const messages = tardisClient.replayNormalized({
+        const messages = tardis.replayNormalized({
           exchange,
           from: from.toISOString(),
           to: to.toISOString(),
           dataTypes,
-          symbols: exchangeDetails.availableSymbols.slice(0, 2).map(s => s.id)
+          symbols: availableSymbols.slice(0, 2).map(s => s.id),
+          withDisconnectMessages: true
         })
 
         let count = 0
         const bufferedMessages = []
+
         for await (const message of messages) {
           bufferedMessages.push(message)
           count++
-          if (count >= 100) {
+          if (count === 100) {
             break
           }
         }
@@ -217,10 +224,46 @@ describe('client', () => {
     1000 * 60 * 10
   )
 
+  test(
+    'streams real-time messages for each supported exchange',
+    async () => {
+      const skippedExchanges = ['bitstamp', 'binance-dex']
+      for (const exchange of EXCHANGES) {
+        if (skippedExchanges.includes(exchange)) {
+          continue
+        }
+
+        const exchangeDetails = await tardis.getExchangeDetails(exchange)
+        const dataTypes: DataType[] = createMapper(exchange).supportedDataTypes as any
+        const validPrefixes = ['btc', 'xbt', 'pi_']
+        const availableSymbols = exchangeDetails.availableSymbols.filter(s =>
+          validPrefixes.some(p => s.id.toLocaleLowerCase().startsWith(p))
+        )
+        const messages = tardis.streamNormalized({
+          exchange,
+          dataTypes,
+          symbols: availableSymbols
+            .filter(s => s.availableTo === undefined)
+            .slice(0, 2)
+            .map(s => s.id)
+        })
+
+        let count = 0
+        for await (const _ of messages) {
+          if (count >= 50) {
+            break
+          }
+          count++
+        }
+      }
+    },
+    1000 * 60 * 10
+  )
+
   test.skip(
     'clears cache dir',
     async () => {
-      await tardisClient.clearCache()
+      await tardis.clearCache()
     },
     1000 * 60
   )
