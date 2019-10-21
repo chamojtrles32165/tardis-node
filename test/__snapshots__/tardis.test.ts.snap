@@ -11960,7 +11960,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:01.094Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.201Z,
+    "timestamp": 2019-07-01T00:00:01.094Z,
     "type": "book_change",
   },
   Object {
@@ -11975,7 +11975,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.020Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.201Z,
+    "timestamp": 2019-07-01T00:00:02.020Z,
     "type": "book_change",
   },
   Object {
@@ -12054,7 +12054,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.842Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.202Z,
+    "timestamp": 2019-07-01T00:00:02.842Z,
     "type": "book_change",
   },
   Object {
@@ -12069,7 +12069,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:43.257Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.243Z,
+    "timestamp": 2019-07-01T00:00:43.257Z,
     "type": "book_change",
   },
   Object {
@@ -12084,7 +12084,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:45.528Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.245Z,
+    "timestamp": 2019-07-01T00:00:45.528Z,
     "type": "book_change",
   },
   Object {
@@ -12099,7 +12099,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:48.363Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.248Z,
+    "timestamp": 2019-07-01T00:00:48.363Z,
     "type": "book_change",
   },
   Object {
@@ -12114,7 +12114,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:50.474Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.250Z,
+    "timestamp": 2019-07-01T00:00:50.474Z,
     "type": "book_change",
   },
   Object {
@@ -12129,7 +12129,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:52.793Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.252Z,
+    "timestamp": 2019-07-01T00:00:52.793Z,
     "type": "book_change",
   },
   Object {
@@ -12144,7 +12144,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:54.909Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.254Z,
+    "timestamp": 2019-07-01T00:00:54.909Z,
     "type": "book_change",
   },
   Object {
@@ -12159,7 +12159,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:56.390Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.256Z,
+    "timestamp": 2019-07-01T00:00:56.390Z,
     "type": "book_change",
   },
   Object {
@@ -12174,7 +12174,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:58.114Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.258Z,
+    "timestamp": 2019-07-01T00:00:58.114Z,
     "type": "book_change",
   },
   Object {
@@ -12189,7 +12189,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:59.627Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.259Z,
+    "timestamp": 2019-07-01T00:00:59.627Z,
     "type": "book_change",
   },
   Object {
@@ -12204,7 +12204,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:01:00.797Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.260Z,
+    "timestamp": 2019-07-01T00:01:00.797Z,
     "type": "book_change",
   },
   Object {
@@ -12219,7 +12219,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:01:02.705Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.262Z,
+    "timestamp": 2019-07-01T00:01:02.705Z,
     "type": "book_change",
   },
   Object {
@@ -12234,7 +12234,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:01:03.991Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.263Z,
+    "timestamp": 2019-07-01T00:01:03.991Z,
     "type": "book_change",
   },
   Object {
@@ -12249,7 +12249,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:01:06.699Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.266Z,
+    "timestamp": 2019-07-01T00:01:06.699Z,
     "type": "book_change",
   },
   Object {
@@ -12264,7 +12264,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:01:07.675Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.267Z,
+    "timestamp": 2019-07-01T00:01:07.675Z,
     "type": "book_change",
   },
   Object {
@@ -12279,7 +12279,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:01:30.123Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.290Z,
+    "timestamp": 2019-07-01T00:01:30.123Z,
     "type": "book_change",
   },
   Object {
@@ -12299,7 +12299,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:01:30.528Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.290Z,
+    "timestamp": 2019-07-01T00:01:30.528Z,
     "type": "book_change",
   },
   Object {
@@ -12314,7 +12314,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:01:30.910Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.290Z,
+    "timestamp": 2019-07-01T00:01:30.910Z,
     "type": "book_change",
   },
   Object {
@@ -12333,7 +12333,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:01:57.537Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.317Z,
+    "timestamp": 2019-07-01T00:01:57.537Z,
     "type": "book_change",
   },
   Object {
@@ -12353,7 +12353,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:04:06.021Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.446Z,
+    "timestamp": 2019-07-01T00:04:06.021Z,
     "type": "book_change",
   },
   Object {
@@ -12368,7 +12368,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:04:06.337Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.446Z,
+    "timestamp": 2019-07-01T00:04:06.337Z,
     "type": "book_change",
   },
   Object {
@@ -12387,7 +12387,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:04:33.594Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.473Z,
+    "timestamp": 2019-07-01T00:04:33.594Z,
     "type": "book_change",
   },
   Object {
@@ -12402,7 +12402,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:04:33.977Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.473Z,
+    "timestamp": 2019-07-01T00:04:33.977Z,
     "type": "book_change",
   },
   Object {
@@ -12417,7 +12417,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:04:34.290Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.474Z,
+    "timestamp": 2019-07-01T00:04:34.290Z,
     "type": "book_change",
   },
   Object {
@@ -12436,7 +12436,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:04:39.527Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.479Z,
+    "timestamp": 2019-07-01T00:04:39.527Z,
     "type": "book_change",
   },
   Object {
@@ -12455,7 +12455,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:04:45.237Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.485Z,
+    "timestamp": 2019-07-01T00:04:45.237Z,
     "type": "book_change",
   },
   Object {
@@ -12474,7 +12474,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:28.462Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.528Z,
+    "timestamp": 2019-07-01T00:05:28.462Z,
     "type": "book_change",
   },
   Object {
@@ -12489,7 +12489,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:37.273Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.537Z,
+    "timestamp": 2019-07-01T00:05:37.273Z,
     "type": "book_change",
   },
   Object {
@@ -12504,7 +12504,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:37.695Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.537Z,
+    "timestamp": 2019-07-01T00:05:37.695Z,
     "type": "book_change",
   },
   Object {
@@ -12524,7 +12524,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:38.080Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.538Z,
+    "timestamp": 2019-07-01T00:05:38.080Z,
     "type": "book_change",
   },
   Object {
@@ -12539,7 +12539,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:39.021Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.538Z,
+    "timestamp": 2019-07-01T00:05:39.021Z,
     "type": "book_change",
   },
   Object {
@@ -12554,7 +12554,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:39.162Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.539Z,
+    "timestamp": 2019-07-01T00:05:39.162Z,
     "type": "book_change",
   },
   Object {
@@ -12573,7 +12573,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:52.376Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.552Z,
+    "timestamp": 2019-07-01T00:05:52.376Z,
     "type": "book_change",
   },
   Object {
@@ -12588,7 +12588,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:52.645Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.552Z,
+    "timestamp": 2019-07-01T00:05:52.645Z,
     "type": "book_change",
   },
   Object {
@@ -12603,7 +12603,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:52.989Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.552Z,
+    "timestamp": 2019-07-01T00:05:52.989Z,
     "type": "book_change",
   },
   Object {
@@ -12618,7 +12618,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:57.402Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.557Z,
+    "timestamp": 2019-07-01T00:05:57.402Z,
     "type": "book_change",
   },
   Object {
@@ -12638,7 +12638,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:57.834Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.557Z,
+    "timestamp": 2019-07-01T00:05:57.834Z,
     "type": "book_change",
   },
   Object {
@@ -12653,7 +12653,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:58.236Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.558Z,
+    "timestamp": 2019-07-01T00:05:58.236Z,
     "type": "book_change",
   },
   Object {
@@ -12672,7 +12672,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:58.541Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.558Z,
+    "timestamp": 2019-07-01T00:05:58.541Z,
     "type": "book_change",
   },
   Object {
@@ -12691,7 +12691,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:05:58.878Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.558Z,
+    "timestamp": 2019-07-01T00:05:58.878Z,
     "type": "book_change",
   },
   Object {
@@ -12706,7 +12706,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:06:01.894Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.561Z,
+    "timestamp": 2019-07-01T00:06:01.894Z,
     "type": "book_change",
   },
   Object {
@@ -12721,7 +12721,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:06:02.272Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.562Z,
+    "timestamp": 2019-07-01T00:06:02.272Z,
     "type": "book_change",
   },
   Object {
@@ -12740,7 +12740,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:07:24.183Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.644Z,
+    "timestamp": 2019-07-01T00:07:24.183Z,
     "type": "book_change",
   },
   Object {
@@ -12767,7 +12767,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:07:30.372Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.650Z,
+    "timestamp": 2019-07-01T00:07:30.372Z,
     "type": "book_change",
   },
   Object {
@@ -12782,7 +12782,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:07:30.765Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.650Z,
+    "timestamp": 2019-07-01T00:07:30.765Z,
     "type": "book_change",
   },
   Object {
@@ -12806,7 +12806,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:07:31.415Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.651Z,
+    "timestamp": 2019-07-01T00:07:31.415Z,
     "type": "book_change",
   },
   Object {
@@ -12825,7 +12825,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:07:31.852Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.651Z,
+    "timestamp": 2019-07-01T00:07:31.852Z,
     "type": "book_change",
   },
   Object {
@@ -12844,7 +12844,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:07:32.853Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.652Z,
+    "timestamp": 2019-07-01T00:07:32.853Z,
     "type": "book_change",
   },
   Object {
@@ -12863,7 +12863,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:07:33.657Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.653Z,
+    "timestamp": 2019-07-01T00:07:33.657Z,
     "type": "book_change",
   },
   Object {
@@ -12888,7 +12888,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:09:34.227Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.774Z,
+    "timestamp": 2019-07-01T00:09:34.227Z,
     "type": "book_change",
   },
   Object {
@@ -12903,7 +12903,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:09:34.683Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.774Z,
+    "timestamp": 2019-07-01T00:09:34.683Z,
     "type": "book_change",
   },
   Object {
@@ -12918,7 +12918,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:09:34.944Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.774Z,
+    "timestamp": 2019-07-01T00:09:34.944Z,
     "type": "book_change",
   },
   Object {
@@ -12937,7 +12937,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:09:37.509Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.777Z,
+    "timestamp": 2019-07-01T00:09:37.509Z,
     "type": "book_change",
   },
   Object {
@@ -12957,7 +12957,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:09:50.923Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.790Z,
+    "timestamp": 2019-07-01T00:09:50.923Z,
     "type": "book_change",
   },
   Object {
@@ -12972,7 +12972,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:09:51.399Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.791Z,
+    "timestamp": 2019-07-01T00:09:51.399Z,
     "type": "book_change",
   },
   Object {
@@ -12987,7 +12987,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:09:51.599Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.791Z,
+    "timestamp": 2019-07-01T00:09:51.599Z,
     "type": "book_change",
   },
   Object {
@@ -13012,7 +13012,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:12:32.369Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.952Z,
+    "timestamp": 2019-07-01T00:12:32.369Z,
     "type": "book_change",
   },
   Object {
@@ -13032,7 +13032,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:12:32.765Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.952Z,
+    "timestamp": 2019-07-01T00:12:32.765Z,
     "type": "book_change",
   },
   Object {
@@ -13047,7 +13047,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:12:45.222Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.965Z,
+    "timestamp": 2019-07-01T00:12:45.222Z,
     "type": "book_change",
   },
   Object {
@@ -13062,7 +13062,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:12:45.603Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.965Z,
+    "timestamp": 2019-07-01T00:12:45.603Z,
     "type": "book_change",
   },
   Object {
@@ -13081,7 +13081,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:12:46.698Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.966Z,
+    "timestamp": 2019-07-01T00:12:46.698Z,
     "type": "book_change",
   },
   Object {
@@ -13100,7 +13100,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:12:47.355Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.967Z,
+    "timestamp": 2019-07-01T00:12:47.355Z,
     "type": "book_change",
   },
   Object {
@@ -13119,7 +13119,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:12:48.025Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.968Z,
+    "timestamp": 2019-07-01T00:12:48.025Z,
     "type": "book_change",
   },
   Object {
@@ -13134,7 +13134,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:12:49.875Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.969Z,
+    "timestamp": 2019-07-01T00:12:49.875Z,
     "type": "book_change",
   },
   Object {
@@ -13149,7 +13149,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:12:50.216Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.970Z,
+    "timestamp": 2019-07-01T00:12:50.216Z,
     "type": "book_change",
   },
   Object {
@@ -13164,7 +13164,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:12:59.194Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.979Z,
+    "timestamp": 2019-07-01T00:12:59.194Z,
     "type": "book_change",
   },
   Object {
@@ -13179,7 +13179,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:12:59.632Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.979Z,
+    "timestamp": 2019-07-01T00:12:59.632Z,
     "type": "book_change",
   },
   Object {
@@ -13198,7 +13198,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:13:00.285Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.980Z,
+    "timestamp": 2019-07-01T00:13:00.285Z,
     "type": "book_change",
   },
   Object {
@@ -13217,7 +13217,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:13:00.642Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.980Z,
+    "timestamp": 2019-07-01T00:13:00.642Z,
     "type": "book_change",
   },
   Object {
@@ -13232,7 +13232,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:13:01.062Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.981Z,
+    "timestamp": 2019-07-01T00:13:01.062Z,
     "type": "book_change",
   },
   Object {
@@ -13247,7 +13247,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:13:01.454Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:19.981Z,
+    "timestamp": 2019-07-01T00:13:01.454Z,
     "type": "book_change",
   },
   Object {
@@ -13266,7 +13266,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:14:14.474Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.054Z,
+    "timestamp": 2019-07-01T00:14:14.474Z,
     "type": "book_change",
   },
   Object {
@@ -13298,7 +13298,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:14:16.166Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.056Z,
+    "timestamp": 2019-07-01T00:14:16.166Z,
     "type": "book_change",
   },
   Object {
@@ -13313,7 +13313,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:14:16.968Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.056Z,
+    "timestamp": 2019-07-01T00:14:16.968Z,
     "type": "book_change",
   },
   Object {
@@ -13337,7 +13337,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:14:17.308Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.057Z,
+    "timestamp": 2019-07-01T00:14:17.308Z,
     "type": "book_change",
   },
   Object {
@@ -13352,7 +13352,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:14:17.624Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.057Z,
+    "timestamp": 2019-07-01T00:14:17.624Z,
     "type": "book_change",
   },
   Object {
@@ -13371,7 +13371,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:14:18.526Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.058Z,
+    "timestamp": 2019-07-01T00:14:18.526Z,
     "type": "book_change",
   },
   Object {
@@ -13395,7 +13395,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:16:27.293Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.187Z,
+    "timestamp": 2019-07-01T00:16:27.293Z,
     "type": "book_change",
   },
   Object {
@@ -13414,7 +13414,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:16:38.083Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.198Z,
+    "timestamp": 2019-07-01T00:16:38.083Z,
     "type": "book_change",
   },
   Object {
@@ -13429,7 +13429,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:16:45.331Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.205Z,
+    "timestamp": 2019-07-01T00:16:45.331Z,
     "type": "book_change",
   },
   Object {
@@ -13444,7 +13444,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:16:45.736Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.205Z,
+    "timestamp": 2019-07-01T00:16:45.736Z,
     "type": "book_change",
   },
   Object {
@@ -13464,7 +13464,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:20:35.244Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.435Z,
+    "timestamp": 2019-07-01T00:20:35.244Z,
     "type": "book_change",
   },
   Object {
@@ -13479,7 +13479,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:20:35.631Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.435Z,
+    "timestamp": 2019-07-01T00:20:35.631Z,
     "type": "book_change",
   },
   Object {
@@ -13498,7 +13498,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:20:39.288Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.439Z,
+    "timestamp": 2019-07-01T00:20:39.288Z,
     "type": "book_change",
   },
   Object {
@@ -13513,7 +13513,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:21:01.792Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.461Z,
+    "timestamp": 2019-07-01T00:21:01.792Z,
     "type": "book_change",
   },
   Object {
@@ -13528,7 +13528,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:21:02.075Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.462Z,
+    "timestamp": 2019-07-01T00:21:02.075Z,
     "type": "book_change",
   },
   Object {
@@ -13552,7 +13552,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:26:26.944Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.786Z,
+    "timestamp": 2019-07-01T00:26:26.944Z,
     "type": "book_change",
   },
   Object {
@@ -13567,7 +13567,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:26:44.185Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.804Z,
+    "timestamp": 2019-07-01T00:26:44.185Z,
     "type": "book_change",
   },
   Object {
@@ -13586,7 +13586,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:26:44.577Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.804Z,
+    "timestamp": 2019-07-01T00:26:44.577Z,
     "type": "book_change",
   },
   Object {
@@ -13601,7 +13601,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:26:44.899Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.804Z,
+    "timestamp": 2019-07-01T00:26:44.899Z,
     "type": "book_change",
   },
   Object {
@@ -13628,7 +13628,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:27:51.081Z,
     "symbol": "BTCB-1DE_USDSB-1AC",
-    "timestamp": 1970-01-19T01:52:20.871Z,
+    "timestamp": 2019-07-01T00:27:51.081Z,
     "type": "book_change",
   },
 ]
