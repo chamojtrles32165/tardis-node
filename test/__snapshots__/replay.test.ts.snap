@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
-exports[`tardis replays normalized data for each supported exchange: binance 1`] = `
+exports[`replay replays normalized data for each supported exchange: binance 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -11946,7 +11946,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: binance-dex 1`] = `
+exports[`replay replays normalized data for each supported exchange: binance-dex 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -13634,7 +13634,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: binance-futures 1`] = `
+exports[`replay replays normalized data for each supported exchange: binance-futures 1`] = `
 Array [
   Object {
     "exchange": "binance-futures",
@@ -21563,7 +21563,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: binance-jersey 1`] = `
+exports[`replay replays normalized data for each supported exchange: binance-jersey 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -24685,7 +24685,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: binance-us 1`] = `
+exports[`replay replays normalized data for each supported exchange: binance-us 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -30042,7 +30042,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: bitfinex 1`] = `
+exports[`replay replays normalized data for each supported exchange: bitfinex 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -33085,7 +33085,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: bitfinex-derivatives 1`] = `
+exports[`replay replays normalized data for each supported exchange: bitfinex-derivatives 1`] = `
 Array [
   Object {
     "exchange": "bitfinex-derivatives",
@@ -35366,7 +35366,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: bitflyer 1`] = `
+exports[`replay replays normalized data for each supported exchange: bitflyer 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -39506,7 +39506,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: bitmex 1`] = `
+exports[`replay replays normalized data for each supported exchange: bitmex 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -107361,7 +107361,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: bitstamp 1`] = `
+exports[`replay replays normalized data for each supported exchange: bitstamp 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -173884,7 +173884,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: coinbase 1`] = `
+exports[`replay replays normalized data for each supported exchange: coinbase 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -231563,7 +231563,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: cryptofacilities 1`] = `
+exports[`replay replays normalized data for each supported exchange: cryptofacilities 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -234187,7 +234187,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: deribit 1`] = `
+exports[`replay replays normalized data for each supported exchange: deribit 1`] = `
 Array [
   Object {
     "exchange": "deribit",
@@ -239868,7 +239868,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: ftx 1`] = `
+exports[`replay replays normalized data for each supported exchange: ftx 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -242642,7 +242642,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: gemini 1`] = `
+exports[`replay replays normalized data for each supported exchange: gemini 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -267488,7 +267488,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: kraken 1`] = `
+exports[`replay replays normalized data for each supported exchange: kraken 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -278360,7 +278360,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays normalized data for each supported exchange: okex 1`] = `
+exports[`replay replays normalized data for each supported exchange: okex 1`] = `
 Array [
   Object {
     "asks": Array [
@@ -286738,7 +286738,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays raw Binance data feed for 1st of Jun 2019 (batpax trades) 1`] = `
+exports[`replay replays raw Binance data feed for 1st of Jun 2019 (batpax trades) 1`] = `
 Array [
   "{\\"stream\\":\\"batpax@trade\\",\\"data\\":{\\"e\\":\\"trade\\",\\"E\\":1559348756326,\\"s\\":\\"BATPAX\\",\\"t\\":12428,\\"p\\":\\"0.34520000\\",\\"q\\":\\"47.05000000\\",\\"b\\":713454,\\"a\\":714150,\\"T\\":1559348756323,\\"m\\":true,\\"M\\":true}}",
   "{\\"stream\\":\\"batpax@trade\\",\\"data\\":{\\"e\\":\\"trade\\",\\"E\\":1559348989828,\\"s\\":\\"BATPAX\\",\\"t\\":12429,\\"p\\":\\"0.34500000\\",\\"q\\":\\"593.96000000\\",\\"b\\":714222,\\"a\\":714221,\\"T\\":1559348989824,\\"m\\":false,\\"M\\":true}}",
@@ -286786,7 +286786,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays raw Binance data feed for 1st of Jun 2019 (batpax trades) 2`] = `
+exports[`replay replays raw Binance data feed for 1st of Jun 2019 (batpax trades) 2`] = `
 Array [
   2019-06-01T00:25:56.444Z,
   2019-06-01T00:29:49.945Z,
@@ -286834,7 +286834,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays raw Bitmex data feed (ETHUSD trades) for 1st of April 2019 and compares with not decoded sample: bitmex-received-messages 1`] = `
+exports[`replay replays raw Bitmex data feed (ETHUSD trades) for 1st of April 2019 and compares with not decoded sample: bitmex-received-messages 1`] = `
 Array [
   Object {
     "action": "partial",
@@ -395389,7 +395389,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays raw Bitmex data feed (ETHUSD trades) for 1st of April 2019 and compares with not decoded sample: bitmex-received-messages 2`] = `
+exports[`replay replays raw Bitmex data feed (ETHUSD trades) for 1st of April 2019 and compares with not decoded sample: bitmex-received-messages 2`] = `
 Array [
   Object {
     "action": "partial",
@@ -503944,7 +503944,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays raw Bitmex data feed (ETHUSD trades) for 1st of April 2019 and compares with not decoded sample: bitmex-received-timestamps 1`] = `
+exports[`replay replays raw Bitmex data feed (ETHUSD trades) for 1st of April 2019 and compares with not decoded sample: bitmex-received-timestamps 1`] = `
 Array [
   2019-05-01T00:00:00.216Z,
   2019-05-01T00:00:10.611Z,
@@ -506239,7 +506239,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays raw Bitmex data feed (ETHUSD trades) for 1st of April 2019 and compares with not decoded sample: bitmex-received-timestamps 2`] = `
+exports[`replay replays raw Bitmex data feed (ETHUSD trades) for 1st of April 2019 and compares with not decoded sample: bitmex-received-timestamps 2`] = `
 Array [
   2019-05-01T00:00:00.216Z,
   2019-05-01T00:00:10.611Z,
@@ -508534,7 +508534,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays raw Coinbase data feed for 1st of Jun 2019 (ZEC-USDC trades) 1`] = `
+exports[`replay replays raw Coinbase data feed for 1st of Jun 2019 (ZEC-USDC trades) 1`] = `
 Array [
   "{\\"type\\":\\"match\\",\\"trade_id\\":298130,\\"maker_order_id\\":\\"48e3e5b7-cace-415e-9ab1-cfcefa597b73\\",\\"taker_order_id\\":\\"3e5b4921-28de-483a-aff2-d805f3e7283f\\",\\"side\\":\\"sell\\",\\"size\\":\\"0.22815391\\",\\"price\\":\\"90.34000000\\",\\"product_id\\":\\"ZEC-USDC\\",\\"sequence\\":127066231,\\"time\\":\\"2019-06-01T00:00:10.382000Z\\"}",
   "{\\"type\\":\\"match\\",\\"trade_id\\":298131,\\"maker_order_id\\":\\"48e3e5b7-cace-415e-9ab1-cfcefa597b73\\",\\"taker_order_id\\":\\"3d9fe026-dd36-43ca-b9ee-b412f133984e\\",\\"side\\":\\"sell\\",\\"size\\":\\"10.59160694\\",\\"price\\":\\"90.34000000\\",\\"product_id\\":\\"ZEC-USDC\\",\\"sequence\\":127066374,\\"time\\":\\"2019-06-01T00:00:25.354000Z\\"}",
@@ -508757,7 +508757,7 @@ Array [
 ]
 `;
 
-exports[`tardis replays raw Coinbase data feed for 1st of Jun 2019 (ZEC-USDC trades) 2`] = `
+exports[`replay replays raw Coinbase data feed for 1st of Jun 2019 (ZEC-USDC trades) 2`] = `
 Array [
   2019-06-01T00:00:10.426Z,
   2019-06-01T00:00:25.399Z,
