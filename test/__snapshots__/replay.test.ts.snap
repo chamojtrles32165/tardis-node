@@ -21568,1246 +21568,1950 @@ Array [
   Object {
     "asks": Array [
       Object {
-        "amount": 0.004223,
-        "price": 4709.72,
+        "amount": 0.075481,
+        "price": 7104.17,
       },
       Object {
-        "amount": 0.042903,
-        "price": 4709.73,
+        "amount": 0.031561,
+        "price": 7104.18,
       },
       Object {
-        "amount": 0.053449,
-        "price": 4773.36,
+        "amount": 0.064904,
+        "price": 7150,
       },
       Object {
-        "amount": 0.01,
-        "price": 4784.1,
+        "amount": 0.091156,
+        "price": 7167.2,
       },
       Object {
-        "amount": 0.052323,
-        "price": 4842.81,
+        "amount": 0.1,
+        "price": 7171,
       },
       Object {
-        "amount": 0.041155,
-        "price": 4898.99,
+        "amount": 0.017931,
+        "price": 7176.06,
       },
       Object {
-        "amount": 1.035482,
-        "price": 4899,
+        "amount": 0.013888,
+        "price": 7200,
       },
       Object {
-        "amount": 0.004465,
-        "price": 4900,
+        "amount": 0.108322,
+        "price": 7213.6,
       },
       Object {
-        "amount": 0.057474,
-        "price": 4918.26,
+        "amount": 0.1008,
+        "price": 7251.21,
       },
       Object {
-        "amount": 0.051578,
-        "price": 4998.9,
+        "amount": 0.062763,
+        "price": 7270,
       },
       Object {
-        "amount": 0.004552,
-        "price": 4999,
+        "amount": 0.0158,
+        "price": 7272.23,
       },
       Object {
-        "amount": 0.049929,
-        "price": 5052.57,
+        "amount": 0.073829,
+        "price": 7287.88,
       },
       Object {
-        "amount": 0.054439,
-        "price": 5131.83,
+        "amount": 0.0777,
+        "price": 7291.51,
       },
       Object {
-        "amount": 0.08358,
-        "price": 5187.69,
+        "amount": 0.086539,
+        "price": 7300,
       },
       Object {
-        "amount": 0.077783,
-        "price": 5296.45,
-      },
-      Object {
-        "amount": 0.048296,
-        "price": 5300,
-      },
-      Object {
-        "amount": 0.35,
-        "price": 5349,
-      },
-      Object {
-        "amount": 0.080004,
-        "price": 5359.01,
-      },
-      Object {
-        "amount": 0.089462,
-        "price": 5400,
-      },
-      Object {
-        "amount": 0.037225,
-        "price": 5401.04,
-      },
-      Object {
-        "amount": 0.090291,
-        "price": 5451.3,
-      },
-      Object {
-        "amount": 0.097021,
-        "price": 5557.02,
-      },
-      Object {
-        "amount": 0.021059,
-        "price": 5600,
-      },
-      Object {
-        "amount": 0.085877,
-        "price": 5638.69,
-      },
-      Object {
-        "amount": 0.087403,
-        "price": 5742.43,
-      },
-      Object {
-        "amount": 0.118197,
-        "price": 5817.15,
-      },
-      Object {
-        "amount": 0.101189,
-        "price": 5929.19,
-      },
-      Object {
-        "amount": 0.004201,
-        "price": 5950,
-      },
-      Object {
-        "amount": 0.086159,
-        "price": 6014.03,
-      },
-      Object {
-        "amount": 0.108859,
-        "price": 6107.05,
-      },
-      Object {
-        "amount": 0.112254,
-        "price": 6222.86,
-      },
-      Object {
-        "amount": 0.139017,
-        "price": 6325.1,
-      },
-      Object {
-        "amount": 0.128208,
-        "price": 6452.98,
-      },
-      Object {
-        "amount": 0.150231,
-        "price": 6571.76,
-      },
-      Object {
-        "amount": 0.128013,
-        "price": 6652.02,
-      },
-      Object {
-        "amount": 0.121476,
-        "price": 6782.35,
-      },
-      Object {
-        "amount": 0.161586,
-        "price": 6861.39,
-      },
-      Object {
-        "amount": 0.13907,
-        "price": 7006.12,
-      },
-      Object {
-        "amount": 0.171949,
-        "price": 7157.64,
-      },
-      Object {
-        "amount": 0.232635,
-        "price": 7262.38,
-      },
-      Object {
-        "amount": 0.250113,
-        "price": 7435.86,
-      },
-      Object {
-        "amount": 0.20867,
-        "price": 7607.25,
-      },
-      Object {
-        "amount": 0.009465,
-        "price": 25000,
-      },
-      Object {
-        "amount": 0.035404,
-        "price": 41630,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.483749,
-        "price": 4696.92,
-      },
-      Object {
-        "amount": 0.080102,
-        "price": 4685.24,
+        "amount": 0.112169,
+        "price": 7325.39,
       },
       Object {
         "amount": 0.2,
-        "price": 4672.95,
+        "price": 7327.49,
       },
       Object {
-        "amount": 1.025989,
-        "price": 4670.67,
+        "amount": 0.067316,
+        "price": 7335.87,
       },
       Object {
-        "amount": 1.252134,
-        "price": 4654.29,
+        "amount": 0.015842,
+        "price": 7337.69,
       },
       Object {
-        "amount": 0.12025,
-        "price": 4654.28,
+        "amount": 0.05,
+        "price": 7350,
       },
       Object {
-        "amount": 1,
-        "price": 4650,
+        "amount": 0.386827,
+        "price": 7365.06,
       },
       Object {
-        "amount": 0.041201,
-        "price": 4625.09,
+        "amount": 0.1,
+        "price": 7400,
       },
       Object {
-        "amount": 0.10574,
-        "price": 4623.36,
+        "amount": 0.017114,
+        "price": 7404.32,
       },
       Object {
-        "amount": 0.130381,
-        "price": 4602.1,
+        "amount": 0.141215,
+        "price": 7404.92,
       },
       Object {
-        "amount": 0.250744,
-        "price": 4601.98,
+        "amount": 0.328361,
+        "price": 7405.57,
       },
       Object {
-        "amount": 0.006541,
-        "price": 4586.15,
+        "amount": 0.420971,
+        "price": 7447.02,
       },
       Object {
-        "amount": 0.021838,
-        "price": 4580,
+        "amount": 0.5132,
+        "price": 7450,
       },
       Object {
-        "amount": 0.133305,
-        "price": 4570.75,
+        "amount": 0.0777,
+        "price": 7479.04,
       },
       Object {
-        "amount": 0.003,
-        "price": 4555,
+        "amount": 0.525938,
+        "price": 7488.48,
       },
       Object {
-        "amount": 0.016636,
-        "price": 4550.71,
+        "amount": 4.266429,
+        "price": 7520,
       },
       Object {
-        "amount": 0.004401,
-        "price": 4543.99,
+        "amount": 0.810599,
+        "price": 7535.39,
       },
       Object {
-        "amount": 0.100466,
-        "price": 4537.1,
+        "amount": 0.465505,
+        "price": 7566.66,
       },
       Object {
-        "amount": 0.009933,
-        "price": 4502,
+        "amount": 0.752594,
+        "price": 7603.54,
       },
       Object {
-        "amount": 0.82704,
-        "price": 4501,
+        "amount": 0.0777,
+        "price": 7626.39,
       },
       Object {
-        "amount": 0.153413,
-        "price": 4500.41,
+        "amount": 0.0777,
+        "price": 7632.44,
       },
       Object {
-        "amount": 0.263361,
-        "price": 4500,
+        "amount": 0.498124,
+        "price": 7640.43,
       },
       Object {
-        "amount": 0.0067,
-        "price": 4485,
+        "amount": 0.015679,
+        "price": 7661.09,
       },
       Object {
-        "amount": 0.126181,
-        "price": 4466.34,
+        "amount": 0.513107,
+        "price": 7673.54,
       },
       Object {
-        "amount": 0.004658,
-        "price": 4452,
+        "amount": 0.674262,
+        "price": 7717.03,
       },
       Object {
-        "amount": 0.09813,
-        "price": 4428.27,
+        "amount": 0.038428,
+        "price": 7730.68,
       },
       Object {
-        "amount": 0.430743,
-        "price": 4411,
+        "amount": 0.644128,
+        "price": 7764.54,
       },
       Object {
-        "amount": 0.193403,
-        "price": 4401,
+        "amount": 0.0777,
+        "price": 7773.58,
       },
       Object {
-        "amount": 0.020729,
-        "price": 4400,
+        "amount": 0.0777,
+        "price": 7773.59,
       },
       Object {
-        "amount": 1.345461,
-        "price": 4390,
+        "amount": 0.0777,
+        "price": 7773.6,
       },
       Object {
-        "amount": 0.155928,
-        "price": 4376.77,
+        "amount": 0.292438,
+        "price": 7800,
       },
       Object {
-        "amount": 0.097461,
-        "price": 4350,
+        "amount": 0.744378,
+        "price": 7804.76,
       },
       Object {
-        "amount": 0.114559,
-        "price": 4333.12,
+        "amount": 0.09995,
+        "price": 7810,
       },
       Object {
-        "amount": 0.209306,
-        "price": 4300,
+        "amount": 0.015882,
+        "price": 7817.8,
       },
       Object {
-        "amount": 0.0116,
-        "price": 4299,
+        "amount": 0.882926,
+        "price": 7853.15,
       },
       Object {
-        "amount": 0.011646,
-        "price": 4294,
+        "amount": 0.645044,
+        "price": 7901.54,
       },
       Object {
-        "amount": 0.179463,
-        "price": 4288.29,
+        "amount": 0.014731,
+        "price": 7903.39,
       },
       Object {
-        "amount": 0.01243,
-        "price": 4275.74,
+        "amount": 0.691859,
+        "price": 7945.05,
       },
       Object {
-        "amount": 0.0075,
-        "price": 4265,
+        "amount": 0.014926,
+        "price": 7976.46,
       },
       Object {
-        "amount": 0.004704,
-        "price": 4251.5,
+        "amount": 1.036354,
+        "price": 7981.84,
       },
       Object {
-        "amount": 0.393649,
-        "price": 4250,
+        "amount": 0.029985,
+        "price": 7999,
       },
       Object {
-        "amount": 0.190371,
-        "price": 4246.49,
+        "amount": 0.772457,
+        "price": 8021.04,
       },
       Object {
-        "amount": 0.051744,
-        "price": 4242,
+        "amount": 0.015169,
+        "price": 8050,
       },
       Object {
-        "amount": 0.047343,
-        "price": 4224.47,
+        "amount": 0.858088,
+        "price": 8055.05,
       },
       Object {
-        "amount": 0.166568,
-        "price": 4206.95,
+        "amount": 1.112375,
+        "price": 8094.65,
       },
       Object {
-        "amount": 0.011927,
-        "price": 4190.4,
+        "amount": 0.806075,
+        "price": 8129.07,
       },
       Object {
-        "amount": 0.047778,
-        "price": 4186.8,
+        "amount": 0.000187,
+        "price": 8140.76,
       },
       Object {
-        "amount": 0.214307,
-        "price": 4156.3,
+        "amount": 1.407041,
+        "price": 8162.91,
       },
       Object {
-        "amount": 0.120483,
-        "price": 4150,
+        "amount": 1.402153,
+        "price": 8211.05,
       },
       Object {
-        "amount": 0.048346,
-        "price": 4136.8,
+        "amount": 1.181428,
+        "price": 8250.28,
       },
       Object {
-        "amount": 0.212682,
-        "price": 4122.22,
+        "amount": 1.465285,
+        "price": 8285.18,
       },
       Object {
-        "amount": 0.121939,
-        "price": 4114,
+        "amount": 0.1,
+        "price": 8300.59,
       },
       Object {
-        "amount": 0.073276,
-        "price": 4094.1,
+        "amount": 0.019114,
+        "price": 8321.28,
       },
       Object {
-        "amount": 0.020768,
-        "price": 4090,
+        "amount": 0.018924,
+        "price": 8322.11,
       },
       Object {
-        "amount": 0.205682,
-        "price": 4085.29,
+        "amount": 0.0134,
+        "price": 8323.15,
       },
       Object {
-        "amount": 0.12903,
-        "price": 4075,
+        "amount": 1.336923,
+        "price": 8327.29,
       },
       Object {
-        "amount": 0.030722,
-        "price": 4070,
+        "amount": 0.014295,
+        "price": 8355.32,
       },
       Object {
-        "amount": 1.289638,
-        "price": 4065,
+        "amount": 0.013808,
+        "price": 8364.98,
       },
       Object {
-        "amount": 0.07392,
-        "price": 4058.4,
+        "amount": 0.013713,
+        "price": 8372.11,
       },
       Object {
-        "amount": 0.230458,
-        "price": 4045.09,
+        "amount": 0.013,
+        "price": 8400,
+      },
+      Object {
+        "amount": 0.0135,
+        "price": 8443.73,
+      },
+      Object {
+        "amount": 0.0137,
+        "price": 8485.31,
+      },
+      Object {
+        "amount": 0.117647,
+        "price": 8499.99,
+      },
+      Object {
+        "amount": 0.049975,
+        "price": 8500,
+      },
+      Object {
+        "amount": 0.017793,
+        "price": 8508.34,
+      },
+      Object {
+        "amount": 0.017954,
+        "price": 8528.8,
+      },
+      Object {
+        "amount": 0.214186,
+        "price": 8593,
+      },
+      Object {
+        "amount": 0.015711,
+        "price": 8877.07,
+      },
+      Object {
+        "amount": 0.0144,
+        "price": 8921.69,
+      },
+      Object {
+        "amount": 0.014545,
+        "price": 8923.47,
+      },
+      Object {
+        "amount": 0.015,
+        "price": 8928.8,
+      },
+      Object {
+        "amount": 0.014733,
+        "price": 8966.53,
+      },
+      Object {
+        "amount": 0.455241,
+        "price": 9000,
+      },
+      Object {
+        "amount": 0.04999,
+        "price": 9002,
+      },
+      Object {
+        "amount": 0.0142,
+        "price": 9014.28,
+      },
+      Object {
+        "amount": 0.0141,
+        "price": 9059.58,
+      },
+      Object {
+        "amount": 0.014,
+        "price": 9105.1,
+      },
+      Object {
+        "amount": 0.018165,
+        "price": 9111.07,
+      },
+      Object {
+        "amount": 0.0197,
+        "price": 9151.77,
+      },
+      Object {
+        "amount": 0.0197,
+        "price": 9219.98,
+      },
+      Object {
+        "amount": 0.037121,
+        "price": 9253,
+      },
+      Object {
+        "amount": 0.0196,
+        "price": 9266.31,
+      },
+      Object {
+        "amount": 0.022464,
+        "price": 9292.95,
+      },
+      Object {
+        "amount": 0.04999,
+        "price": 9300.14,
+      },
+      Object {
+        "amount": 0.0195,
+        "price": 9312.87,
+      },
+      Object {
+        "amount": 0.083784,
+        "price": 9320,
+      },
+      Object {
+        "amount": 0.0194,
+        "price": 9359.66,
+      },
+      Object {
+        "amount": 0.0147,
+        "price": 9393.89,
+      },
+      Object {
+        "amount": 0.083235,
+        "price": 9405,
+      },
+      Object {
+        "amount": 0.0193,
+        "price": 9406.7,
+      },
+      Object {
+        "amount": 0.0023,
+        "price": 9425.62,
+      },
+      Object {
+        "amount": 0.0145,
+        "price": 9429.51,
+      },
+      Object {
+        "amount": 0.0192,
+        "price": 9453.96,
+      },
+      Object {
+        "amount": 0.0025,
+        "price": 9485.47,
+      },
+      Object {
+        "amount": 0.020908,
+        "price": 9501.47,
+      },
+      Object {
+        "amount": 0.02187,
+        "price": 9545.43,
+      },
+      Object {
+        "amount": 0.000276,
+        "price": 9627.73,
+      },
+      Object {
+        "amount": 1.5,
+        "price": 9650,
+      },
+      Object {
+        "amount": 0.007659,
+        "price": 9678.51,
+      },
+      Object {
+        "amount": 0.022385,
+        "price": 9679.04,
+      },
+      Object {
+        "amount": 0.0179,
+        "price": 9693.89,
+      },
+      Object {
+        "amount": 0.249988,
+        "price": 9700,
+      },
+      Object {
+        "amount": 0.02071,
+        "price": 9742.6,
+      },
+      Object {
+        "amount": 0.017978,
+        "price": 9821.39,
+      },
+      Object {
+        "amount": 0.0176,
+        "price": 9873.69,
+      },
+      Object {
+        "amount": 0.0175,
+        "price": 9923.31,
+      },
+      Object {
+        "amount": 0.020228,
+        "price": 9974.17,
+      },
+      Object {
+        "amount": 0.300645,
+        "price": 9990,
+      },
+      Object {
+        "amount": 0.296464,
+        "price": 10000,
+      },
+      Object {
+        "amount": 0.020016,
+        "price": 10080.32,
+      },
+      Object {
+        "amount": 0.006386,
+        "price": 10182.96,
+      },
+      Object {
+        "amount": 0.01,
+        "price": 10199.99,
+      },
+      Object {
+        "amount": 0.0021,
+        "price": 10219.94,
       },
       Object {
         "amount": 0.006,
-        "price": 4025,
+        "price": 10268.78,
       },
       Object {
-        "amount": 0.074574,
-        "price": 4022.8,
+        "amount": 0.002,
+        "price": 10323.16,
       },
       Object {
-        "amount": 0.005263,
-        "price": 4020,
+        "amount": 0.0059,
+        "price": 10372.5,
       },
       Object {
-        "amount": 0.05,
-        "price": 4017,
+        "amount": 0.002,
+        "price": 10427.44,
       },
       Object {
-        "amount": 0.194825,
-        "price": 4014,
+        "amount": 0.0059,
+        "price": 10477.27,
       },
       Object {
-        "amount": 0.22086,
-        "price": 4008.63,
+        "amount": 0.03998,
+        "price": 10500,
       },
       Object {
-        "amount": 2.2,
-        "price": 4006,
+        "amount": 0.0019,
+        "price": 10532.77,
       },
       Object {
-        "amount": 0.278565,
-        "price": 4000,
+        "amount": 0.0058,
+        "price": 10583.11,
       },
       Object {
-        "amount": 0.024205,
-        "price": 3990,
+        "amount": 0.01,
+        "price": 10599.99,
       },
       Object {
-        "amount": 0.07524,
-        "price": 3987.2,
+        "amount": 0.0019,
+        "price": 10639.16,
       },
       Object {
-        "amount": 0.212571,
-        "price": 3971.96,
+        "amount": 0.11,
+        "price": 10699,
       },
       Object {
-        "amount": 0.075918,
-        "price": 3951.6,
+        "amount": 0.0019,
+        "price": 10746.63,
       },
       Object {
-        "amount": 0.506329,
-        "price": 3950,
+        "amount": 0.003195,
+        "price": 10770,
       },
       Object {
-        "amount": 0.20919,
-        "price": 3940.48,
+        "amount": 0.045956,
+        "price": 10800,
       },
       Object {
-        "amount": 0.102142,
-        "price": 3916.1,
+        "amount": 0.001948,
+        "price": 10855.18,
       },
       Object {
-        "amount": 0.025796,
-        "price": 3900,
+        "amount": 0.003195,
+        "price": 10990,
       },
       Object {
-        "amount": 0.219256,
-        "price": 3896.19,
+        "amount": 0.002913,
+        "price": 11100,
       },
       Object {
-        "amount": 0.0028,
-        "price": 3885,
+        "amount": 0.08582,
+        "price": 11500,
       },
       Object {
-        "amount": 0.361965,
-        "price": 3868.45,
+        "amount": 0.02625,
+        "price": 11500.47,
       },
       Object {
-        "amount": 0.233469,
-        "price": 3838.52,
+        "amount": 0.103663,
+        "price": 11697.05,
       },
       Object {
-        "amount": 0.017016,
-        "price": 3803.91,
+        "amount": 0.101988,
+        "price": 11800,
       },
       Object {
-        "amount": 0.005261,
-        "price": 3801,
+        "amount": 0.138218,
+        "price": 11980,
       },
       Object {
-        "amount": 0.103233,
-        "price": 3800,
+        "amount": 0.294281,
+        "price": 12000,
       },
       Object {
-        "amount": 0.302535,
-        "price": 3788.86,
+        "amount": 0.000184,
+        "price": 12250,
       },
       Object {
-        "amount": 0.051075,
-        "price": 3775,
+        "amount": 0.077748,
+        "price": 12478.09,
       },
       Object {
-        "amount": 0.368895,
-        "price": 3755.33,
+        "amount": 0.233244,
+        "price": 12673,
       },
       Object {
-        "amount": 0.160128,
-        "price": 3747,
-      },
-      Object {
-        "amount": 0.13675,
-        "price": 3746.53,
-      },
-      Object {
-        "amount": 0.067206,
-        "price": 3720.01,
-      },
-      Object {
-        "amount": 0.369087,
-        "price": 3715.33,
-      },
-      Object {
-        "amount": 0.117516,
-        "price": 3700,
-      },
-      Object {
-        "amount": 0.005408,
-        "price": 3698,
-      },
-      Object {
-        "amount": 0.081357,
-        "price": 3677,
-      },
-      Object {
-        "amount": 0.383701,
-        "price": 3666.66,
-      },
-      Object {
-        "amount": 0.00683,
-        "price": 3660,
-      },
-      Object {
-        "amount": 0.054794,
-        "price": 3650,
-      },
-      Object {
-        "amount": 0.139191,
-        "price": 3587,
-      },
-      Object {
-        "amount": 0.140134,
-        "price": 3568,
-      },
-      Object {
-        "amount": 0.420521,
-        "price": 3567,
-      },
-      Object {
-        "amount": 0.018717,
-        "price": 3505.27,
-      },
-      Object {
-        "amount": 1.602856,
-        "price": 3500,
-      },
-      Object {
-        "amount": 0.007267,
-        "price": 3440,
-      },
-      Object {
-        "amount": 0.033019,
-        "price": 3427.7,
-      },
-      Object {
-        "amount": 0.023089,
-        "price": 3421.01,
-      },
-      Object {
-        "amount": 0.014615,
-        "price": 3421,
-      },
-      Object {
-        "amount": 0.006276,
-        "price": 3419.34,
-      },
-      Object {
-        "amount": 0.005849,
-        "price": 3419.32,
-      },
-      Object {
-        "amount": 0.005871,
-        "price": 3406.03,
-      },
-      Object {
-        "amount": 0.005873,
-        "price": 3405,
-      },
-      Object {
-        "amount": 0.011026,
-        "price": 3401.45,
-      },
-      Object {
-        "amount": 0.118028,
-        "price": 3389,
-      },
-      Object {
-        "amount": 0.026267,
-        "price": 3370,
-      },
-      Object {
-        "amount": 0.007462,
-        "price": 3350,
-      },
-      Object {
-        "amount": 0.956894,
-        "price": 3320,
-      },
-      Object {
-        "amount": 0.351849,
-        "price": 3300,
-      },
-      Object {
-        "amount": 0.044617,
-        "price": 3250,
-      },
-      Object {
-        "amount": 5,
-        "price": 3200,
-      },
-      Object {
-        "amount": 0.006369,
-        "price": 3140,
-      },
-      Object {
-        "amount": 0.17808,
-        "price": 3125,
-      },
-      Object {
-        "amount": 0.006449,
-        "price": 3101,
-      },
-      Object {
-        "amount": 0.006451,
-        "price": 3100,
-      },
-      Object {
-        "amount": 0.006638,
-        "price": 3055,
-      },
-      Object {
-        "amount": 0.006644,
-        "price": 3010,
-      },
-      Object {
-        "amount": 0.066326,
-        "price": 3008,
-      },
-      Object {
-        "amount": 0.040126,
-        "price": 3003,
-      },
-      Object {
-        "amount": 0.006666,
-        "price": 3000.16,
-      },
-      Object {
-        "amount": 0.559998,
-        "price": 3000,
-      },
-      Object {
-        "amount": 0.006695,
-        "price": 2987,
-      },
-      Object {
-        "amount": 0.141148,
-        "price": 2950,
-      },
-      Object {
-        "amount": 0.188964,
-        "price": 2945,
-      },
-      Object {
-        "amount": 0.230372,
-        "price": 2902,
-      },
-      Object {
-        "amount": 0.006956,
-        "price": 2875,
-      },
-      Object {
-        "amount": 0.177846,
-        "price": 2810,
-      },
-      Object {
-        "amount": 0.007142,
-        "price": 2800,
-      },
-      Object {
-        "amount": 0.05,
-        "price": 2750,
-      },
-      Object {
-        "amount": 0.146814,
-        "price": 2700,
-      },
-      Object {
-        "amount": 0.088422,
-        "price": 2440,
-      },
-      Object {
-        "amount": 0.214316,
-        "price": 2333,
-      },
-      Object {
-        "amount": 0.139195,
-        "price": 2325,
-      },
-      Object {
-        "amount": 0.236854,
-        "price": 2111,
-      },
-      Object {
-        "amount": 0.02,
-        "price": 2000,
-      },
-      Object {
-        "amount": 0.121669,
-        "price": 1995,
-      },
-      Object {
-        "amount": 0.010075,
-        "price": 1985,
-      },
-      Object {
-        "amount": 0.011235,
-        "price": 1780,
+        "amount": 0.1121,
+        "price": 12999,
       },
       Object {
         "amount": 0.2,
-        "price": 500,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": true,
-    "localTimestamp": 2019-05-01T00:00:01.999Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:01.999Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.022992,
-        "price": 4087.93,
+        "price": 13000,
       },
       Object {
-        "amount": 0.033751,
-        "price": 4106.77,
+        "amount": 0.025,
+        "price": 13786,
       },
       Object {
-        "amount": 0.005577,
-        "price": 4124,
+        "amount": 0.000999,
+        "price": 13887,
       },
       Object {
-        "amount": 0.02345,
-        "price": 4128.03,
+        "amount": 0.2,
+        "price": 14000,
       },
       Object {
-        "amount": 0.033877,
-        "price": 4147.75,
+        "amount": 0.055404,
+        "price": 14500,
       },
       Object {
-        "amount": 0.038025,
-        "price": 4167.66,
+        "amount": 0.2,
+        "price": 15000,
       },
       Object {
-        "amount": 0.005508,
-        "price": 4175,
+        "amount": 0.025,
+        "price": 15786,
       },
       Object {
-        "amount": 0.030756,
-        "price": 4186.95,
+        "amount": 0.025,
+        "price": 17786,
       },
       Object {
-        "amount": 0.005476,
-        "price": 4200,
+        "amount": 0.507761,
+        "price": 19695,
       },
       Object {
-        "amount": 0.04052,
-        "price": 4207.91,
+        "amount": 0.025,
+        "price": 19786,
       },
       Object {
-        "amount": 0.005443,
-        "price": 4225,
+        "amount": 0.538941,
+        "price": 19987.15,
       },
       Object {
-        "amount": 0.038381,
-        "price": 4229.13,
+        "amount": 0.477175,
+        "price": 21000,
       },
       Object {
-        "amount": 0.005411,
-        "price": 4250.5,
+        "amount": 0.025,
+        "price": 21786,
       },
       Object {
-        "amount": 0.051172,
-        "price": 4252.32,
+        "amount": 0.025,
+        "price": 23786,
       },
       Object {
-        "amount": 0.047287,
-        "price": 4272.19,
+        "amount": 0.025,
+        "price": 25786,
       },
       Object {
-        "amount": 0.00538,
-        "price": 4275,
+        "amount": 0.025,
+        "price": 27786,
       },
       Object {
-        "amount": 0.005581,
-        "price": 4300,
+        "amount": 0.025,
+        "price": 29786,
       },
       Object {
-        "amount": 0.049627,
-        "price": 4310.43,
+        "amount": 0.025,
+        "price": 31786,
       },
       Object {
-        "amount": 0.005453,
-        "price": 4325,
+        "amount": 0.025,
+        "price": 33786,
       },
       Object {
-        "amount": 0.05372,
-        "price": 4335,
+        "amount": 0.025,
+        "price": 35786,
       },
       Object {
-        "amount": 0.005516,
-        "price": 4350,
+        "amount": 0.025,
+        "price": 37786,
       },
       Object {
-        "amount": 0.041357,
-        "price": 4368.6,
+        "amount": 0.025,
+        "price": 39786,
       },
       Object {
-        "amount": 0.005486,
-        "price": 4374.1,
+        "amount": 0.025,
+        "price": 41786,
       },
       Object {
-        "amount": 0.051899,
-        "price": 4395.74,
+        "amount": 0.025,
+        "price": 43786,
       },
       Object {
-        "amount": 0.005454,
-        "price": 4400,
+        "amount": 0.025,
+        "price": 45786,
       },
       Object {
-        "amount": 0.005423,
-        "price": 4425,
+        "amount": 0.05,
+        "price": 77999,
       },
       Object {
-        "amount": 0.051805,
-        "price": 4433.34,
-      },
-      Object {
-        "amount": 0.005393,
-        "price": 4450,
-      },
-      Object {
-        "amount": 0.056133,
-        "price": 4458.6,
-      },
-      Object {
-        "amount": 0.005364,
-        "price": 4474,
-      },
-      Object {
-        "amount": 0.024962,
-        "price": 4475,
-      },
-      Object {
-        "amount": 0.046991,
-        "price": 4497.25,
-      },
-      Object {
-        "amount": 0.005334,
-        "price": 4499,
-      },
-      Object {
-        "amount": 0.005305,
-        "price": 4524,
-      },
-      Object {
-        "amount": 0.049867,
-        "price": 4525.82,
-      },
-      Object {
-        "amount": 0.005275,
-        "price": 4549,
-      },
-      Object {
-        "amount": 0.052657,
-        "price": 4557.3,
-      },
-      Object {
-        "amount": 0.005247,
-        "price": 4574,
-      },
-      Object {
-        "amount": 0.084697,
-        "price": 4590.16,
-      },
-      Object {
-        "amount": 0.070229,
-        "price": 4616.69,
-      },
-      Object {
-        "amount": 0.100001,
-        "price": 4648.77,
-      },
-      Object {
-        "amount": 0.093328,
-        "price": 4674.88,
-      },
-      Object {
-        "amount": 0.065329,
-        "price": 4696.17,
-      },
-      Object {
-        "amount": 0.086202,
-        "price": 4724,
-      },
-      Object {
-        "amount": 0.095244,
-        "price": 4751.24,
-      },
-      Object {
-        "amount": 0.095022,
-        "price": 4785.86,
-      },
-      Object {
-        "amount": 0.091791,
-        "price": 4824.49,
-      },
-      Object {
-        "amount": 0.129495,
-        "price": 4855.11,
-      },
-      Object {
-        "amount": 0.120567,
-        "price": 5850,
-      },
-      Object {
-        "amount": 0.5,
-        "price": 6000,
+        "amount": 0.05,
+        "price": 84000,
       },
     ],
     "bids": Array [
       Object {
-        "amount": 0.012054,
-        "price": 4071.77,
+        "amount": 0.002826,
+        "price": 7077.38,
       },
       Object {
-        "amount": 0.484645,
-        "price": 4039.71,
+        "amount": 0.038477,
+        "price": 7077.37,
       },
       Object {
-        "amount": 1.098059,
+        "amount": 0.001426,
+        "price": 7073.47,
+      },
+      Object {
+        "amount": 0.056098,
+        "price": 7065.4,
+      },
+      Object {
+        "amount": 0.008475,
+        "price": 7042.04,
+      },
+      Object {
+        "amount": 0.020266,
+        "price": 7024.86,
+      },
+      Object {
+        "amount": 0.1,
+        "price": 7021,
+      },
+      Object {
+        "amount": 1.189084,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 0.081617,
+        "price": 7004.44,
+      },
+      Object {
+        "amount": 0.035364,
+        "price": 6975,
+      },
+      Object {
+        "amount": 0.083854,
+        "price": 6968.89,
+      },
+      Object {
+        "amount": 0.016697,
+        "price": 6962.2,
+      },
+      Object {
+        "amount": 0.000145,
+        "price": 6958,
+      },
+      Object {
+        "amount": 0.000145,
+        "price": 6944,
+      },
+      Object {
+        "amount": 0.106158,
+        "price": 6933.89,
+      },
+      Object {
+        "amount": 0.000145,
+        "price": 6933,
+      },
+      Object {
+        "amount": 0.0777,
+        "price": 6927.78,
+      },
+      Object {
+        "amount": 1.661121,
+        "price": 6925,
+      },
+      Object {
+        "amount": 0.000146,
+        "price": 6908,
+      },
+      Object {
+        "amount": 0.007241,
+        "price": 6905,
+      },
+      Object {
+        "amount": 0.2,
+        "price": 6901.5,
+      },
+      Object {
+        "amount": 1,
+        "price": 6901,
+      },
+      Object {
+        "amount": 0.0166,
+        "price": 6900.66,
+      },
+      Object {
+        "amount": 0.075213,
+        "price": 6900,
+      },
+      Object {
+        "amount": 0.112665,
+        "price": 6898.79,
+      },
+      Object {
+        "amount": 0.000146,
+        "price": 6895.01,
+      },
+      Object {
+        "amount": 0.000146,
+        "price": 6883,
+      },
+      Object {
+        "amount": 0.014536,
+        "price": 6879,
+      },
+      Object {
+        "amount": 0.006734,
+        "price": 6877,
+      },
+      Object {
+        "amount": 0.037118,
+        "price": 6875,
+      },
+      Object {
+        "amount": 0.000146,
+        "price": 6871,
+      },
+      Object {
+        "amount": 0.506944,
+        "price": 6863.95,
+      },
+      Object {
+        "amount": 0.000147,
+        "price": 6858,
+      },
+      Object {
+        "amount": 1.859254,
+        "price": 6850,
+      },
+      Object {
+        "amount": 0.000147,
+        "price": 6846,
+      },
+      Object {
+        "amount": 0.0777,
+        "price": 6836.79,
+      },
+      Object {
+        "amount": 0.000147,
+        "price": 6833,
+      },
+      Object {
+        "amount": 0.393469,
+        "price": 6827.39,
+      },
+      Object {
+        "amount": 0.000148,
+        "price": 6822,
+      },
+      Object {
+        "amount": 0.000148,
+        "price": 6808,
+      },
+      Object {
+        "amount": 0.007347,
+        "price": 6805,
+      },
+      Object {
+        "amount": 0.377815,
+        "price": 6800,
+      },
+      Object {
+        "amount": 0.414931,
+        "price": 6798.26,
+      },
+      Object {
+        "amount": 0.000148,
+        "price": 6797,
+      },
+      Object {
+        "amount": 0.000148,
+        "price": 6783,
+      },
+      Object {
+        "amount": 0.02097,
+        "price": 6781,
+      },
+      Object {
+        "amount": 0.000149,
+        "price": 6773,
+      },
+      Object {
+        "amount": 0.939837,
+        "price": 6769.14,
+      },
+      Object {
+        "amount": 0.000149,
+        "price": 6758,
+      },
+      Object {
+        "amount": 0.162867,
+        "price": 6754,
+      },
+      Object {
+        "amount": 2,
+        "price": 6750,
+      },
+      Object {
+        "amount": 0.000149,
+        "price": 6748,
+      },
+      Object {
+        "amount": 0.477121,
+        "price": 6740.01,
+      },
+      Object {
+        "amount": 0.00015,
+        "price": 6733,
+      },
+      Object {
+        "amount": 0.001486,
+        "price": 6729,
+      },
+      Object {
+        "amount": 0.00015,
+        "price": 6723,
+      },
+      Object {
+        "amount": 0.928629,
+        "price": 6710.88,
+      },
+      Object {
+        "amount": 0.00015,
+        "price": 6708,
+      },
+      Object {
+        "amount": 0.007457,
+        "price": 6705,
+      },
+      Object {
+        "amount": 0.051638,
+        "price": 6700,
+      },
+      Object {
+        "amount": 0.00015,
+        "price": 6699,
+      },
+      Object {
+        "amount": 0.000151,
+        "price": 6683,
+      },
+      Object {
+        "amount": 0.857073,
+        "price": 6680.41,
+      },
+      Object {
+        "amount": 0.000151,
+        "price": 6675,
+      },
+      Object {
+        "amount": 0.0015,
+        "price": 6666.58,
+      },
+      Object {
+        "amount": 0.000151,
+        "price": 6658,
+      },
+      Object {
+        "amount": 0.000151,
+        "price": 6650,
+      },
+      Object {
+        "amount": 0.909574,
+        "price": 6645.84,
+      },
+      Object {
+        "amount": 0.000152,
+        "price": 6625,
+      },
+      Object {
+        "amount": 0.2243,
+        "price": 6620,
+      },
+      Object {
+        "amount": 0.781998,
+        "price": 6612.98,
+      },
+      Object {
+        "amount": 0.00757,
+        "price": 6605,
+      },
+      Object {
+        "amount": 0.000153,
+        "price": 6601,
+      },
+      Object {
+        "amount": 0.078634,
+        "price": 6600,
+      },
+      Object {
+        "amount": 0.000082,
+        "price": 6597.96,
+      },
+      Object {
+        "amount": 0.875028,
+        "price": 6578.38,
+      },
+      Object {
+        "amount": 0.000153,
+        "price": 6576,
+      },
+      Object {
+        "amount": 0.039289,
+        "price": 6570,
+      },
+      Object {
+        "amount": 0.867424,
+        "price": 6552.67,
+      },
+      Object {
+        "amount": 0.000154,
+        "price": 6552,
+      },
+      Object {
+        "amount": 0.000154,
+        "price": 6528,
+      },
+      Object {
+        "amount": 0.811999,
+        "price": 6526.96,
+      },
+      Object {
+        "amount": 0.007686,
+        "price": 6505,
+      },
+      Object {
+        "amount": 0.000155,
+        "price": 6503,
+      },
+      Object {
+        "amount": 0.94426,
+        "price": 6501.24,
+      },
+      Object {
+        "amount": 0.038461,
+        "price": 6500,
+      },
+      Object {
+        "amount": 0.000155,
+        "price": 6478,
+      },
+      Object {
+        "amount": 1.260076,
+        "price": 6475.53,
+      },
+      Object {
+        "amount": 0.000156,
+        "price": 6454,
+      },
+      Object {
+        "amount": 0.001581,
+        "price": 6451,
+      },
+      Object {
+        "amount": 1.344481,
+        "price": 6448.51,
+      },
+      Object {
+        "amount": 0.000157,
+        "price": 6429,
+      },
+      Object {
+        "amount": 1.339323,
+        "price": 6410.39,
+      },
+      Object {
+        "amount": 0.007963,
+        "price": 6405,
+      },
+      Object {
+        "amount": 0.98084,
+        "price": 6400,
+      },
+      Object {
+        "amount": 0.000158,
+        "price": 6380,
+      },
+      Object {
+        "amount": 0.003137,
+        "price": 6375,
+      },
+      Object {
+        "amount": 1.181387,
+        "price": 6371,
+      },
+      Object {
+        "amount": 0.000158,
+        "price": 6356,
+      },
+      Object {
+        "amount": 1.675764,
+        "price": 6334.86,
+      },
+      Object {
+        "amount": 0.000159,
+        "price": 6331,
+      },
+      Object {
+        "amount": 0.00016,
+        "price": 6307,
+      },
+      Object {
+        "amount": 0.00793,
+        "price": 6305,
+      },
+      Object {
+        "amount": 1.709448,
+        "price": 6301.62,
+      },
+      Object {
+        "amount": 0.193993,
+        "price": 6300,
+      },
+      Object {
+        "amount": 0.00016,
+        "price": 6283,
+      },
+      Object {
+        "amount": 1.972531,
+        "price": 6269.52,
+      },
+      Object {
+        "amount": 0.000161,
+        "price": 6258,
+      },
+      Object {
+        "amount": 1.840108,
+        "price": 6241.62,
+      },
+      Object {
+        "amount": 0.000162,
+        "price": 6233,
+      },
+      Object {
+        "amount": 0.000162,
+        "price": 6209,
+      },
+      Object {
+        "amount": 1.269159,
+        "price": 6208.18,
+      },
+      Object {
+        "amount": 0.000163,
+        "price": 6184,
+      },
+      Object {
+        "amount": 1.467807,
+        "price": 6171.14,
+      },
+      Object {
+        "amount": 1.269468,
+        "price": 6143.73,
+      },
+      Object {
+        "amount": 1.639084,
+        "price": 6115.89,
+      },
+      Object {
+        "amount": 0.017,
+        "price": 6100,
+      },
+      Object {
+        "amount": 1.687788,
+        "price": 6083.14,
+      },
+      Object {
+        "amount": 0.098666,
+        "price": 6000,
+      },
+      Object {
+        "amount": 0.008362,
+        "price": 5980,
+      },
+      Object {
+        "amount": 0.019,
+        "price": 5900,
+      },
+      Object {
+        "amount": 0.010981,
+        "price": 5860,
+      },
+      Object {
+        "amount": 1,
+        "price": 5850,
+      },
+      Object {
+        "amount": 0.089057,
+        "price": 5815,
+      },
+      Object {
+        "amount": 0.034512,
+        "price": 5795,
+      },
+      Object {
+        "amount": 0.155709,
+        "price": 5780,
+      },
+      Object {
+        "amount": 0.155979,
+        "price": 5770,
+      },
+      Object {
+        "amount": 0.02,
+        "price": 5759.15,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5758,
+      },
+      Object {
+        "amount": 0.026079,
+        "price": 5752,
+      },
+      Object {
+        "amount": 0.087131,
+        "price": 5750,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5738,
+      },
+      Object {
+        "amount": 0.104927,
+        "price": 5731.49,
+      },
+      Object {
+        "amount": 0.000176,
+        "price": 5725,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5718,
+      },
+      Object {
+        "amount": 0.218718,
+        "price": 5700,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5698,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5678,
+      },
+      Object {
+        "amount": 0.000177,
+        "price": 5675,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5658,
+      },
+      Object {
+        "amount": 0.008846,
+        "price": 5653,
+      },
+      Object {
+        "amount": 0.000178,
+        "price": 5650,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5638,
+      },
+      Object {
+        "amount": 0.000179,
+        "price": 5625,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5618,
+      },
+      Object {
+        "amount": 0.058825,
+        "price": 5610,
+      },
+      Object {
+        "amount": 0.044822,
+        "price": 5600,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5598,
+      },
+      Object {
+        "amount": 0.053616,
+        "price": 5596,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5578,
+      },
+      Object {
+        "amount": 0.000181,
+        "price": 5575,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5558,
+      },
+      Object {
+        "amount": 0.000181,
+        "price": 5550,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5538,
+      },
+      Object {
+        "amount": 0.000182,
+        "price": 5525,
+      },
+      Object {
+        "amount": 0.181161,
+        "price": 5520,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5518,
+      },
+      Object {
+        "amount": 0.182025,
+        "price": 5500,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5498,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5478,
+      },
+      Object {
+        "amount": 0.000184,
+        "price": 5475,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5458,
+      },
+      Object {
+        "amount": 0.010266,
+        "price": 5457,
+      },
+      Object {
+        "amount": 0.09164,
+        "price": 5456.2,
+      },
+      Object {
+        "amount": 0.046056,
+        "price": 5450,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5438,
+      },
+      Object {
+        "amount": 0.000186,
+        "price": 5425,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5418,
+      },
+      Object {
+        "amount": 0.046483,
+        "price": 5400,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5398,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5378,
+      },
+      Object {
+        "amount": 0.000187,
+        "price": 5375,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5358,
+      },
+      Object {
+        "amount": 0.000188,
+        "price": 5350,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5338,
+      },
+      Object {
+        "amount": 0.000189,
+        "price": 5325,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5318,
+      },
+      Object {
+        "amount": 0.00019,
+        "price": 5300,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5298,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5278,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5258,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5238,
+      },
+      Object {
+        "amount": 0.095606,
+        "price": 5230,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5218,
+      },
+      Object {
+        "amount": 0.000194,
+        "price": 5200,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5198,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5178,
+      },
+      Object {
+        "amount": 0.000195,
+        "price": 5175,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5158,
+      },
+      Object {
+        "amount": 0.000196,
+        "price": 5150,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5138,
+      },
+      Object {
+        "amount": 0.000197,
+        "price": 5125,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5118,
+      },
+      Object {
+        "amount": 0.000198,
+        "price": 5100,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5098,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5078,
+      },
+      Object {
+        "amount": 0.000199,
+        "price": 5075,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5058,
+      },
+      Object {
+        "amount": 0.0002,
+        "price": 5050,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5038,
+      },
+      Object {
+        "amount": 0.0002,
+        "price": 5025,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 5018,
+      },
+      Object {
+        "amount": 0.039992,
+        "price": 5001,
+      },
+      Object {
+        "amount": 1.231202,
+        "price": 5000,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4980,
+      },
+      Object {
+        "amount": 0.000203,
+        "price": 4975,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4960,
+      },
+      Object {
+        "amount": 0.000204,
+        "price": 4950,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4940,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4920,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4900,
+      },
+      Object {
+        "amount": 0.212281,
+        "price": 4888,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4880,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4860,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4840,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4820,
+      },
+      Object {
+        "amount": 0.831413,
+        "price": 4811.11,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4800,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4780,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4760,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4740,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4720,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4700,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4680,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4660,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4640,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4620,
+      },
+      Object {
+        "amount": 0.093715,
+        "price": 4600,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4580,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4560,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4540,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4520,
+      },
+      Object {
+        "amount": 0.140382,
+        "price": 4500,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4480,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4460,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4440,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4420,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4400,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4390,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4380,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4370,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4360,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4350,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4340,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4330,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4320,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4310,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4300,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4290,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4280,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4270,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4260,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4250,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4240,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4230,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4220,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4210,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4200,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4190,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4180,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4170,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4160,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4150,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4140,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4130,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4120,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4110,
+      },
+      Object {
+        "amount": 0.104898,
+        "price": 4100,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4090,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4080,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4070,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4060,
+      },
+      Object {
+        "amount": 0.248913,
+        "price": 4050,
+      },
+      Object {
+        "amount": 0.002,
+        "price": 4040,
+      },
+      Object {
+        "amount": 0.002,
         "price": 4030,
       },
       Object {
-        "amount": 0.941726,
-        "price": 3990.21,
+        "amount": 0.002,
+        "price": 4020,
       },
       Object {
-        "amount": 0.042048,
-        "price": 3990.2,
+        "amount": 0.002,
+        "price": 4010,
       },
       Object {
-        "amount": 0.051379,
-        "price": 3976.34,
+        "amount": 0.253757,
+        "price": 4000,
       },
       Object {
-        "amount": 1.435956,
-        "price": 3969.5,
+        "amount": 0.003,
+        "price": 3990,
       },
       Object {
-        "amount": 0.01,
-        "price": 3965,
+        "amount": 0.003,
+        "price": 3980,
       },
       Object {
-        "amount": 0.066331,
-        "price": 3960.87,
+        "amount": 0.003,
+        "price": 3970,
       },
       Object {
-        "amount": 0.059792,
+        "amount": 0.003,
+        "price": 3960,
+      },
+      Object {
+        "amount": 0.003,
+        "price": 3950,
+      },
+      Object {
+        "amount": 0.003,
+        "price": 3940,
+      },
+      Object {
+        "amount": 0.031751,
         "price": 3936.85,
       },
       Object {
-        "amount": 0.070922,
-        "price": 3920.21,
+        "amount": 0.003,
+        "price": 3930,
       },
       Object {
-        "amount": 0.01,
+        "amount": 0.049954,
         "price": 3920,
       },
       Object {
-        "amount": 0.055129,
-        "price": 3906.95,
-      },
-      Object {
-        "amount": 0.032051,
-        "price": 3900,
-      },
-      Object {
-        "amount": 0.04719,
-        "price": 3892.16,
-      },
-      Object {
-        "amount": 0.058442,
-        "price": 3876.91,
-      },
-      Object {
-        "amount": 0.072961,
-        "price": 3859.17,
-      },
-      Object {
-        "amount": 0.058715,
-        "price": 3834.74,
+        "amount": 0.048203,
+        "price": 3890,
       },
       Object {
         "amount": 0.019607,
         "price": 3825,
       },
       Object {
-        "amount": 0.070851,
-        "price": 3814.44,
-      },
-      Object {
-        "amount": 0.032894,
+        "amount": 0.222042,
         "price": 3800,
       },
       Object {
-        "amount": 0.087666,
-        "price": 3796,
-      },
-      Object {
-        "amount": 0.286171,
-        "price": 3792.23,
-      },
-      Object {
-        "amount": 0.099528,
-        "price": 3778.36,
-      },
-      Object {
-        "amount": 0.06993,
-        "price": 3764.97,
-      },
-      Object {
-        "amount": 0.04601,
-        "price": 3760,
-      },
-      Object {
-        "amount": 0.096079,
-        "price": 3752.65,
-      },
-      Object {
-        "amount": 0.102673,
-        "price": 3732.19,
-      },
-      Object {
-        "amount": 0.082138,
-        "price": 3720.02,
-      },
-      Object {
-        "amount": 0.067577,
+        "amount": 0.02027,
         "price": 3700,
       },
       Object {
-        "amount": 0.089055,
-        "price": 3698.23,
-      },
-      Object {
-        "amount": 0.107497,
-        "price": 3684.57,
-      },
-      Object {
-        "amount": 0.107244,
-        "price": 3662.13,
-      },
-      Object {
-        "amount": 0.154458,
-        "price": 3638.61,
-      },
-      Object {
-        "amount": 0.143117,
-        "price": 3616.86,
-      },
-      Object {
-        "amount": 0.03709,
-        "price": 3607.43,
-      },
-      Object {
-        "amount": 0.11688,
-        "price": 3603.22,
-      },
-      Object {
-        "amount": 0.02778,
+        "amount": 0.277777,
         "price": 3600,
-      },
-      Object {
-        "amount": 0.190643,
-        "price": 3579.77,
-      },
-      Object {
-        "amount": 0.140234,
-        "price": 3566.5,
-      },
-      Object {
-        "amount": 1.403926,
-        "price": 3561.44,
       },
       Object {
         "amount": 0.007029,
         "price": 3557.75,
       },
       Object {
-        "amount": 0.223688,
-        "price": 3552.55,
-      },
-      Object {
-        "amount": 0.220364,
-        "price": 3530.09,
-      },
-      Object {
-        "amount": 0.234694,
-        "price": 3512.44,
-      },
-      Object {
-        "amount": 1.1425,
-        "price": 3501.11,
-      },
-      Object {
-        "amount": 0.071428,
-        "price": 3500,
-      },
-      Object {
-        "amount": 0.216704,
-        "price": 3492.02,
-      },
-      Object {
-        "amount": 0.810979,
-        "price": 3490,
-      },
-      Object {
-        "amount": 1.435123,
-        "price": 3484.02,
-      },
-      Object {
-        "amount": 0.26603,
-        "price": 3479.37,
-      },
-      Object {
-        "amount": 0.08,
-        "price": 3450,
-      },
-      Object {
-        "amount": 1.467743,
-        "price": 3406.59,
-      },
-      Object {
-        "amount": 0.8,
-        "price": 3400,
-      },
-      Object {
-        "amount": 0.014928,
-        "price": 3350,
-      },
-      Object {
-        "amount": 1.501875,
-        "price": 3329.17,
-      },
-      Object {
-        "amount": 0.18182,
+        "amount": 0.556832,
         "price": 3300,
-      },
-      Object {
-        "amount": 1,
-        "price": 3284,
-      },
-      Object {
-        "amount": 0.13,
-        "price": 3281,
       },
       Object {
         "amount": 0.007649,
         "price": 3269,
       },
       Object {
-        "amount": 0.467425,
-        "price": 3251.75,
+        "amount": 0.03125,
+        "price": 3200,
       },
       Object {
-        "amount": 0.101005,
-        "price": 3200,
+        "amount": 0.007206,
+        "price": 3125,
       },
       Object {
         "amount": 0.011291,
         "price": 3109.34,
       },
       Object {
-        "amount": 0.033253,
-        "price": 3007.24,
+        "amount": 0.333333,
+        "price": 3000,
       },
       Object {
-        "amount": 0.711233,
-        "price": 2812,
+        "amount": 0.387932,
+        "price": 2900,
       },
       Object {
-        "amount": 0.379681,
-        "price": 2730,
-      },
-      Object {
-        "amount": 0.074487,
-        "price": 2685,
-      },
-      Object {
-        "amount": 0.800004,
+        "amount": 1.494236,
         "price": 2500,
+      },
+      Object {
+        "amount": 0.888888,
+        "price": 2250,
+      },
+      Object {
+        "amount": 1,
+        "price": 2000,
+      },
+      Object {
+        "amount": 1.184459,
+        "price": 1850,
+      },
+      Object {
+        "amount": 0.027746,
+        "price": 901.01,
+      },
+      Object {
+        "amount": 0.118638,
+        "price": 842.9,
       },
       Object {
         "amount": 1,
@@ -22820,1609 +23524,1391 @@ Array [
     ],
     "exchange": "binance-jersey",
     "isSnapshot": true,
-    "localTimestamp": 2019-05-01T00:00:01.999Z,
+    "localTimestamp": 2019-11-01T00:00:06.811Z,
     "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:01.999Z,
+    "timestamp": 2019-11-01T00:00:06.811Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.05,
+        "price": 7171,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:06.811Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:06.805Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.110173,
+        "price": 8228.79,
+      },
+      Object {
+        "amount": 0.083582,
+        "price": 8228.8,
+      },
+      Object {
+        "amount": 0.032958,
+        "price": 8240.28,
+      },
+      Object {
+        "amount": 1,
+        "price": 8247.84,
+      },
+      Object {
+        "amount": 0.055717,
+        "price": 8248.28,
+      },
+      Object {
+        "amount": 0.682285,
+        "price": 8253.5,
+      },
+      Object {
+        "amount": 0.34139,
+        "price": 8270.6,
+      },
+      Object {
+        "amount": 0.096,
+        "price": 8270.61,
+      },
+      Object {
+        "amount": 0.101536,
+        "price": 8314.7,
+      },
+      Object {
+        "amount": 0.107825,
+        "price": 8356.37,
+      },
+      Object {
+        "amount": 0.060733,
+        "price": 8398.57,
+      },
+      Object {
+        "amount": 0.006028,
+        "price": 8399,
+      },
+      Object {
+        "amount": 0.029715,
+        "price": 8410,
+      },
+      Object {
+        "amount": 0.10661,
+        "price": 8441.8,
+      },
+      Object {
+        "amount": 0.3784,
+        "price": 8484.01,
+      },
+      Object {
+        "amount": 0.2,
+        "price": 8512.9,
+      },
+      Object {
+        "amount": 0.819352,
+        "price": 8526.88,
+      },
+      Object {
+        "amount": 0.727692,
+        "price": 8550,
+      },
+      Object {
+        "amount": 0.426927,
+        "price": 8569.76,
+      },
+      Object {
+        "amount": 0.005502,
+        "price": 8573.05,
+      },
+      Object {
+        "amount": 0.007599,
+        "price": 8588.84,
+      },
+      Object {
+        "amount": 0.02561,
+        "price": 8589.86,
+      },
+      Object {
+        "amount": 0.011627,
+        "price": 8600,
+      },
+      Object {
+        "amount": 0.02287,
+        "price": 8603.23,
+      },
+      Object {
+        "amount": 0.01906,
+        "price": 8611.55,
+      },
+      Object {
+        "amount": 0.688026,
+        "price": 8613.17,
+      },
+      Object {
+        "amount": 0.04944,
+        "price": 8613.93,
+      },
+      Object {
+        "amount": 0.1,
+        "price": 8640,
+      },
+      Object {
+        "amount": 0.594514,
+        "price": 8655.26,
+      },
+      Object {
+        "amount": 0.929754,
+        "price": 8697.44,
+      },
+      Object {
+        "amount": 0.028735,
+        "price": 8700,
+      },
+      Object {
+        "amount": 0.665581,
+        "price": 8739.63,
+      },
+      Object {
+        "amount": 0.1,
+        "price": 8740,
+      },
+      Object {
+        "amount": 0.01065,
+        "price": 8775.24,
+      },
+      Object {
+        "amount": 0.71776,
+        "price": 8777.19,
+      },
+      Object {
+        "amount": 0.01954,
+        "price": 8780.8,
+      },
+      Object {
+        "amount": 0.00852,
+        "price": 8793.12,
+      },
+      Object {
+        "amount": 0.028409,
+        "price": 8800,
+      },
+      Object {
+        "amount": 0.756609,
+        "price": 8827.87,
+      },
+      Object {
+        "amount": 0.00899,
+        "price": 8876.73,
+      },
+      Object {
+        "amount": 0.706551,
+        "price": 8878.74,
+      },
+      Object {
+        "amount": 0.028089,
+        "price": 8900,
+      },
+      Object {
+        "amount": 0.812072,
+        "price": 8927.74,
+      },
+      Object {
+        "amount": 0.980881,
+        "price": 8967.12,
+      },
+      Object {
+        "amount": 0.070003,
+        "price": 9000,
+      },
+      Object {
+        "amount": 0.745444,
+        "price": 9006.5,
+      },
+      Object {
+        "amount": 1.119054,
+        "price": 9045.88,
+      },
+      Object {
+        "amount": 1,
+        "price": 9050,
+      },
+      Object {
+        "amount": 0.721727,
+        "price": 9083.88,
+      },
+      Object {
+        "amount": 0.015,
+        "price": 9100,
+      },
+      Object {
+        "amount": 0.839285,
+        "price": 9140.41,
+      },
+      Object {
+        "amount": 1.644035,
+        "price": 9150,
+      },
+      Object {
+        "amount": 0.808186,
+        "price": 9186.35,
+      },
+      Object {
+        "amount": 0.0105,
+        "price": 9200,
+      },
+      Object {
+        "amount": 0.33353,
+        "price": 9223.62,
+      },
+      Object {
+        "amount": 1.273472,
+        "price": 9226.29,
+      },
+      Object {
+        "amount": 0.015,
+        "price": 9250,
+      },
+      Object {
+        "amount": 1.149732,
+        "price": 9280.36,
+      },
+      Object {
+        "amount": 0.509196,
+        "price": 9300,
+      },
+      Object {
+        "amount": 1.126131,
+        "price": 9319.92,
+      },
+      Object {
+        "amount": 0.014262,
+        "price": 9350,
+      },
+      Object {
+        "amount": 1.275349,
+        "price": 9366.53,
+      },
+      Object {
+        "amount": 0.522755,
+        "price": 9400,
+      },
+      Object {
+        "amount": 1.2264,
+        "price": 9420.6,
+      },
+      Object {
+        "amount": 0.009989,
+        "price": 9430,
+      },
+      Object {
+        "amount": 0.11633,
+        "price": 9450,
+      },
+      Object {
+        "amount": 0.002533,
+        "price": 9469.92,
+      },
+      Object {
+        "amount": 1.313881,
+        "price": 9474.86,
+      },
+      Object {
+        "amount": 0.472969,
+        "price": 9500,
+      },
+      Object {
+        "amount": 1.209079,
+        "price": 9527.63,
+      },
+      Object {
+        "amount": 3.413809,
+        "price": 9600,
+      },
+      Object {
+        "amount": 0.089681,
+        "price": 9700,
+      },
+      Object {
+        "amount": 0.000999,
+        "price": 9750,
+      },
+      Object {
+        "amount": 0.019385,
+        "price": 9800,
+      },
+      Object {
+        "amount": 0.015392,
+        "price": 9884,
+      },
+      Object {
+        "amount": 0.002602,
+        "price": 9907,
+      },
+      Object {
+        "amount": 0.504,
+        "price": 9923,
+      },
+      Object {
+        "amount": 0.375693,
+        "price": 9990.86,
+      },
+      Object {
+        "amount": 0.703579,
+        "price": 10000,
+      },
+      Object {
+        "amount": 0.001197,
+        "price": 10035,
+      },
+      Object {
+        "amount": 0.202024,
+        "price": 10200,
+      },
+      Object {
+        "amount": 0.456089,
+        "price": 10253.15,
+      },
+      Object {
+        "amount": 1.358299,
+        "price": 10300,
+      },
+      Object {
+        "amount": 0.0026,
+        "price": 10314,
+      },
+      Object {
+        "amount": 1.357301,
+        "price": 10350,
+      },
+      Object {
+        "amount": 0.005903,
+        "price": 10380,
+      },
+      Object {
+        "amount": 0.000667,
+        "price": 10480,
+      },
+      Object {
+        "amount": 0.016761,
+        "price": 10485,
+      },
+      Object {
+        "amount": 0.001249,
+        "price": 10497.86,
+      },
+      Object {
+        "amount": 0.516994,
+        "price": 10500,
+      },
+      Object {
+        "amount": 0.003034,
+        "price": 10500.01,
+      },
+      Object {
+        "amount": 0.504,
+        "price": 10533,
+      },
+      Object {
+        "amount": 0.000976,
+        "price": 10700,
+      },
+      Object {
+        "amount": 0.094133,
+        "price": 10790.81,
+      },
+      Object {
+        "amount": 0.100873,
+        "price": 10850,
+      },
+      Object {
+        "amount": 0.061479,
+        "price": 10900,
+      },
+      Object {
+        "amount": 0.097864,
+        "price": 10925,
+      },
+      Object {
+        "amount": 0.000976,
+        "price": 10958.99,
+      },
+      Object {
+        "amount": 0.001134,
+        "price": 10975,
+      },
+      Object {
+        "amount": 0.080368,
+        "price": 11000,
+      },
+      Object {
+        "amount": 0.001643,
+        "price": 11000.01,
+      },
+      Object {
+        "amount": 0.09671,
+        "price": 11011,
+      },
+      Object {
+        "amount": 0.143531,
+        "price": 11206,
+      },
+      Object {
+        "amount": 0.016761,
+        "price": 11485,
+      },
+      Object {
+        "amount": 0.166675,
+        "price": 11500,
+      },
+      Object {
+        "amount": 0.4206,
+        "price": 11750,
+      },
+      Object {
+        "amount": 0.002499,
+        "price": 11850,
+      },
+      Object {
+        "amount": 0.02,
+        "price": 11985,
+      },
+      Object {
+        "amount": 0.012201,
+        "price": 11999,
+      },
+      Object {
+        "amount": 0.071367,
+        "price": 12000,
+      },
+      Object {
+        "amount": 0.017978,
+        "price": 12010,
+      },
+      Object {
+        "amount": 0.070664,
+        "price": 12100,
+      },
+      Object {
+        "amount": 0.029396,
+        "price": 12450,
+      },
+      Object {
+        "amount": 0.00088,
+        "price": 12500,
+      },
+      Object {
+        "amount": 0.005458,
+        "price": 12600,
+      },
+      Object {
+        "amount": 0.02,
+        "price": 12985,
+      },
+      Object {
+        "amount": 0.010086,
+        "price": 13000,
+      },
+      Object {
+        "amount": 0.001429,
+        "price": 13400,
+      },
+      Object {
+        "amount": 0.000905,
+        "price": 13500,
+      },
+      Object {
+        "amount": 0.02,
+        "price": 13985,
+      },
+      Object {
+        "amount": 0.000904,
+        "price": 14000,
+      },
+      Object {
+        "amount": 0.000869,
+        "price": 14500,
+      },
+      Object {
+        "amount": 0.02,
+        "price": 14985,
+      },
+      Object {
+        "amount": 0.021266,
+        "price": 15000,
+      },
+      Object {
+        "amount": 0.000956,
+        "price": 15100,
+      },
+      Object {
+        "amount": 0.02,
+        "price": 15985,
+      },
+      Object {
+        "amount": 0.02,
+        "price": 16985,
+      },
+      Object {
+        "amount": 0.372,
+        "price": 17000,
+      },
+      Object {
+        "amount": 0.045916,
+        "price": 17383,
+      },
+      Object {
+        "amount": 0.02,
+        "price": 17985,
+      },
+      Object {
+        "amount": 0.001214,
+        "price": 18888,
+      },
+      Object {
+        "amount": 0.02,
+        "price": 18985,
+      },
+      Object {
+        "amount": 0.02,
+        "price": 19985,
+      },
+      Object {
+        "amount": 0.031181,
+        "price": 20000,
+      },
+      Object {
+        "amount": 0.166034,
+        "price": 24400,
+      },
+      Object {
+        "amount": 0.3,
+        "price": 50000,
+      },
+      Object {
+        "amount": 0.136885,
+        "price": 71000,
+      },
+      Object {
+        "amount": 0.001468,
+        "price": 83101,
+      },
+      Object {
+        "amount": 0.444584,
+        "price": 88000,
+      },
+      Object {
+        "amount": 0.226892,
+        "price": 88100.53,
+      },
+      Object {
+        "amount": 0.214226,
+        "price": 90377.89,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 0.022474,
+        "price": 8209.27,
+      },
+      Object {
+        "amount": 0.040089,
+        "price": 8209.26,
+      },
+      Object {
+        "amount": 0.032943,
+        "price": 8196.95,
+      },
+      Object {
+        "amount": 6.605682,
+        "price": 8190.84,
+      },
+      Object {
+        "amount": 0.07338,
+        "price": 8182.3,
+      },
+      Object {
+        "amount": 0.207285,
+        "price": 8150,
+      },
+      Object {
+        "amount": 1.354281,
+        "price": 8140.4,
+      },
+      Object {
+        "amount": 0.081993,
+        "price": 8140.39,
+      },
+      Object {
+        "amount": 0.05,
+        "price": 8120,
+      },
+      Object {
+        "amount": 1.263269,
+        "price": 8100,
+      },
+      Object {
+        "amount": 0.10687,
+        "price": 8098.21,
+      },
+      Object {
+        "amount": 0.099979,
+        "price": 8055.09,
+      },
+      Object {
+        "amount": 0.062104,
+        "price": 8051,
+      },
+      Object {
+        "amount": 0.279812,
+        "price": 8050,
+      },
+      Object {
+        "amount": 0.310752,
+        "price": 8045,
+      },
+      Object {
+        "amount": 0.311032,
+        "price": 8040,
+      },
+      Object {
+        "amount": 2.000483,
+        "price": 8021,
+      },
+      Object {
+        "amount": 0.081048,
+        "price": 8020,
+      },
+      Object {
+        "amount": 0.558984,
+        "price": 8014.24,
+      },
+      Object {
+        "amount": 0.037302,
+        "price": 8011,
+      },
+      Object {
+        "amount": 0.01,
+        "price": 8009,
+      },
+      Object {
+        "amount": 0.02,
+        "price": 8008.88,
+      },
+      Object {
+        "amount": 0.012496,
+        "price": 8002.03,
+      },
+      Object {
+        "amount": 0.111956,
+        "price": 8001,
+      },
+      Object {
+        "amount": 0.015847,
+        "price": 8000.15,
+      },
+      Object {
+        "amount": 0.048128,
+        "price": 8000.01,
+      },
+      Object {
+        "amount": 1.554858,
+        "price": 8000,
+      },
+      Object {
+        "amount": 0.056286,
+        "price": 7995,
+      },
+      Object {
+        "amount": 0.256622,
+        "price": 7972.58,
+      },
+      Object {
+        "amount": 0.03,
+        "price": 7963.63,
+      },
+      Object {
+        "amount": 1.256597,
+        "price": 7958,
+      },
+      Object {
+        "amount": 0.137904,
+        "price": 7955,
+      },
+      Object {
+        "amount": 1.012579,
+        "price": 7950,
+      },
+      Object {
+        "amount": 0.251889,
+        "price": 7940,
+      },
+      Object {
+        "amount": 0.877619,
+        "price": 7930.91,
+      },
+      Object {
+        "amount": 0.047408,
+        "price": 7930,
+      },
+      Object {
+        "amount": 1.237016,
+        "price": 7900,
+      },
+      Object {
+        "amount": 0.012663,
+        "price": 7896.5,
+      },
+      Object {
+        "amount": 0.02,
+        "price": 7890.56,
+      },
+      Object {
+        "amount": 0.126758,
+        "price": 7889,
+      },
+      Object {
+        "amount": 0.03,
+        "price": 7888.88,
+      },
+      Object {
+        "amount": 0.821145,
+        "price": 7888.42,
+      },
+      Object {
+        "amount": 0.073512,
+        "price": 7880,
+      },
+      Object {
+        "amount": 0.038123,
+        "price": 7870,
+      },
+      Object {
+        "amount": 0.071837,
+        "price": 7850,
+      },
+      Object {
+        "amount": 0.540818,
+        "price": 7844.37,
+      },
+      Object {
+        "amount": 0.063776,
+        "price": 7840,
+      },
+      Object {
+        "amount": 0.038333,
+        "price": 7826,
+      },
+      Object {
+        "amount": 0.012817,
+        "price": 7802.03,
+      },
+      Object {
+        "amount": 0.103239,
+        "price": 7800.66,
+      },
+      Object {
+        "amount": 0.010654,
+        "price": 7800.6,
+      },
+      Object {
+        "amount": 0.293787,
+        "price": 7800,
+      },
+      Object {
+        "amount": 0.816399,
+        "price": 7795.99,
+      },
+      Object {
+        "amount": 0.198278,
+        "price": 7784.66,
+      },
+      Object {
+        "amount": 0.083766,
+        "price": 7780,
+      },
+      Object {
+        "amount": 0.02,
+        "price": 7777.77,
+      },
+      Object {
+        "amount": 0.012891,
+        "price": 7756.9,
+      },
+      Object {
+        "amount": 0.558913,
+        "price": 7755.8,
+      },
+      Object {
+        "amount": 0.116347,
+        "price": 7750,
+      },
+      Object {
+        "amount": 0.258732,
+        "price": 7730,
+      },
+      Object {
+        "amount": 0.647249,
+        "price": 7725,
+      },
+      Object {
+        "amount": 0.74126,
+        "price": 7720.44,
+      },
+      Object {
+        "amount": 0.10187,
+        "price": 7700,
+      },
+      Object {
+        "amount": 0.662661,
+        "price": 7686.94,
+      },
+      Object {
+        "amount": 0.013065,
+        "price": 7653.5,
+      },
+      Object {
+        "amount": 0.032679,
+        "price": 7650,
+      },
+      Object {
+        "amount": 0.819454,
+        "price": 7648.04,
+      },
+      Object {
+        "amount": 0.902958,
+        "price": 7607.8,
+      },
+      Object {
+        "amount": 0.024672,
+        "price": 7600,
+      },
+      Object {
+        "amount": 0.039609,
+        "price": 7575,
+      },
+      Object {
+        "amount": 1.126567,
+        "price": 7567.55,
+      },
+      Object {
+        "amount": 1.493091,
+        "price": 7524.32,
+      },
+      Object {
+        "amount": 0.013292,
+        "price": 7523.2,
+      },
+      Object {
+        "amount": 0.013333,
+        "price": 7500.1,
+      },
+      Object {
+        "amount": 0.013335,
+        "price": 7500,
+      },
+      Object {
+        "amount": 1.238023,
+        "price": 7491.17,
+      },
+      Object {
+        "amount": 1.436833,
+        "price": 7456.43,
+      },
+      Object {
+        "amount": 1.54496,
+        "price": 7422.28,
+      },
+      Object {
+        "amount": 0.134773,
+        "price": 7420,
+      },
+      Object {
+        "amount": 0.135317,
+        "price": 7390,
+      },
+      Object {
+        "amount": 1.671265,
+        "price": 7385.11,
+      },
+      Object {
+        "amount": 1.352502,
+        "price": 7355.67,
+      },
+      Object {
+        "amount": 1.728195,
+        "price": 7313.98,
+      },
+      Object {
+        "amount": 0.050086,
+        "price": 7301.1,
+      },
+      Object {
+        "amount": 1.317029,
+        "price": 7274.32,
+      },
+      Object {
+        "amount": 0.012391,
+        "price": 7260,
+      },
+      Object {
+        "amount": 1.838382,
+        "price": 7231.08,
+      },
+      Object {
+        "amount": 0.061773,
+        "price": 7211,
+      },
+      Object {
+        "amount": 1.819439,
+        "price": 7202.56,
+      },
+      Object {
+        "amount": 0.494876,
+        "price": 7200,
+      },
+      Object {
+        "amount": 0.032306,
+        "price": 7177.5,
+      },
+      Object {
+        "amount": 1.343513,
+        "price": 7174.24,
+      },
+      Object {
+        "amount": 1.222595,
+        "price": 7144.75,
+      },
+      Object {
+        "amount": 1.199902,
+        "price": 7108.7,
+      },
+      Object {
+        "amount": 0.008309,
+        "price": 7082.49,
+      },
+      Object {
+        "amount": 1.850621,
+        "price": 7066.86,
+      },
+      Object {
+        "amount": 0.142247,
+        "price": 7030,
+      },
+      Object {
+        "amount": 0.681092,
+        "price": 7000,
+      },
+      Object {
+        "amount": 0.002899,
+        "price": 6900,
+      },
+      Object {
+        "amount": 0.02612,
+        "price": 6891.52,
+      },
+      Object {
+        "amount": 0.253162,
+        "price": 6850.11,
+      },
+      Object {
+        "amount": 0.326469,
+        "price": 6800,
+      },
+      Object {
+        "amount": 0.118286,
+        "price": 6772.9,
+      },
+      Object {
+        "amount": 0.249273,
+        "price": 6700,
+      },
+      Object {
+        "amount": 0.006951,
+        "price": 6666.52,
+      },
+      Object {
+        "amount": 0.006951,
+        "price": 6665.52,
+      },
+      Object {
+        "amount": 0.01,
+        "price": 6650.01,
+      },
+      Object {
+        "amount": 0.030216,
+        "price": 6619,
+      },
+      Object {
+        "amount": 0.03,
+        "price": 6615,
+      },
+      Object {
+        "amount": 0.001,
+        "price": 6600.03,
+      },
+      Object {
+        "amount": 0.003787,
+        "price": 6600,
+      },
+      Object {
+        "amount": 0.018945,
+        "price": 6598,
+      },
+      Object {
+        "amount": 0.011736,
+        "price": 6561.1,
+      },
+      Object {
+        "amount": 0.152733,
+        "price": 6547.35,
+      },
+      Object {
+        "amount": 0.305623,
+        "price": 6544,
+      },
+      Object {
+        "amount": 0.03,
+        "price": 6501.15,
+      },
+      Object {
+        "amount": 0.236083,
+        "price": 6501,
+      },
+      Object {
+        "amount": 0.317152,
+        "price": 6500,
+      },
+      Object {
+        "amount": 0.004622,
+        "price": 6490,
+      },
+      Object {
+        "amount": 0.546486,
+        "price": 6402.55,
+      },
+      Object {
+        "amount": 0.105455,
+        "price": 6401,
+      },
+      Object {
+        "amount": 0.082031,
+        "price": 6400,
+      },
+      Object {
+        "amount": 0.023525,
+        "price": 6376,
+      },
+      Object {
+        "amount": 0.031397,
+        "price": 6370,
+      },
+      Object {
+        "amount": 0.022331,
+        "price": 6369,
+      },
+      Object {
+        "amount": 0.07857,
+        "price": 6363.7,
+      },
+      Object {
+        "amount": 0.017256,
+        "price": 6345,
+      },
+      Object {
+        "amount": 0.05,
+        "price": 6336,
+      },
+      Object {
+        "amount": 0.00077,
+        "price": 6321.91,
+      },
+      Object {
+        "amount": 2.3727,
+        "price": 6321.9,
+      },
+      Object {
+        "amount": 0.2,
+        "price": 6321,
+      },
+      Object {
+        "amount": 0.474683,
+        "price": 6320,
+      },
+      Object {
+        "amount": 0.317859,
+        "price": 6300,
+      },
+      Object {
+        "amount": 0.007971,
+        "price": 6280,
+      },
+      Object {
+        "amount": 0.024092,
+        "price": 6250,
+      },
+      Object {
+        "amount": 0.003216,
+        "price": 6218,
+      },
+      Object {
+        "amount": 0.057156,
+        "price": 6200,
+      },
+      Object {
+        "amount": 0.001944,
+        "price": 6171.41,
+      },
+      Object {
+        "amount": 0.00212,
+        "price": 6155,
+      },
+      Object {
+        "amount": 0.011194,
+        "price": 6109.5,
+      },
+      Object {
+        "amount": 0.328281,
+        "price": 6100,
+      },
+      Object {
+        "amount": 0.024687,
+        "price": 6076,
+      },
+      Object {
+        "amount": 0.086045,
+        "price": 6021,
+      },
+      Object {
+        "amount": 0.166477,
+        "price": 6007,
+      },
+      Object {
+        "amount": 0.330923,
+        "price": 6000,
+      },
+      Object {
+        "amount": 0.018373,
+        "price": 5987,
+      },
+      Object {
+        "amount": 0.252355,
+        "price": 5944,
+      },
+      Object {
+        "amount": 0.084615,
+        "price": 5909.07,
+      },
+      Object {
+        "amount": 0.259142,
+        "price": 5900,
+      },
+      Object {
+        "amount": 0.07338,
+        "price": 5860,
+      },
+      Object {
+        "amount": 0.017243,
+        "price": 5800,
+      },
+      Object {
+        "amount": 0.175438,
+        "price": 5700,
+      },
+      Object {
+        "amount": 0.175906,
+        "price": 5685,
+      },
+      Object {
+        "amount": 0.011515,
+        "price": 5650,
+      },
+      Object {
+        "amount": 0.535267,
+        "price": 5615,
+      },
+      Object {
+        "amount": 0.022321,
+        "price": 5600,
+      },
+      Object {
+        "amount": 0.00082,
+        "price": 5555,
+      },
+      Object {
+        "amount": 0.180799,
+        "price": 5531,
+      },
+      Object {
+        "amount": 0.499999,
+        "price": 5500,
+      },
+      Object {
+        "amount": 0.045739,
+        "price": 5466,
+      },
+      Object {
+        "amount": 0.091659,
+        "price": 5455,
+      },
+      Object {
+        "amount": 0.370375,
+        "price": 5400,
+      },
+      Object {
+        "amount": 0.074222,
+        "price": 5390,
+      },
+      Object {
+        "amount": 0.198075,
+        "price": 5301,
+      },
+      Object {
+        "amount": 0.19608,
+        "price": 5100,
+      },
+      Object {
+        "amount": 0.006876,
+        "price": 5090,
+      },
+      Object {
+        "amount": 0.208749,
+        "price": 5030,
+      },
+      Object {
+        "amount": 0.02988,
+        "price": 5020,
+      },
+      Object {
+        "amount": 0.021113,
+        "price": 5000,
+      },
+      Object {
+        "amount": 0.15,
+        "price": 4999.99,
+      },
+      Object {
+        "amount": 0.005908,
+        "price": 4900,
+      },
+      Object {
+        "amount": 1,
+        "price": 4821.65,
+      },
+      Object {
+        "amount": 0.031302,
+        "price": 4792,
+      },
+      Object {
+        "amount": 0.6299,
+        "price": 4762,
+      },
+      Object {
+        "amount": 0.021314,
+        "price": 4695,
+      },
+      Object {
+        "amount": 0.165,
+        "price": 4545.45,
+      },
+      Object {
+        "amount": 0.011255,
+        "price": 4000,
+      },
+      Object {
+        "amount": 0.006438,
+        "price": 3900,
+      },
+      Object {
+        "amount": 0.420521,
+        "price": 3567,
+      },
+      Object {
+        "amount": 0.005714,
+        "price": 3500,
+      },
+      Object {
+        "amount": 0.005849,
+        "price": 3419.32,
+      },
+      Object {
+        "amount": 0.005871,
+        "price": 3406.03,
+      },
+      Object {
+        "amount": 0.011026,
+        "price": 3401.45,
+      },
+      Object {
+        "amount": 0.00606,
+        "price": 3300,
+      },
+      Object {
+        "amount": 0.990322,
+        "price": 3100,
+      },
+      Object {
+        "amount": 0.006644,
+        "price": 3010,
+      },
+      Object {
+        "amount": 0.013332,
+        "price": 3000,
+      },
+      Object {
+        "amount": 0.006695,
+        "price": 2987,
+      },
+      Object {
+        "amount": 0.007142,
+        "price": 2800,
+      },
+      Object {
+        "amount": 1.01,
+        "price": 2000,
+      },
+      Object {
+        "amount": 0.011235,
+        "price": 1780,
+      },
+      Object {
+        "amount": 0.010599,
+        "price": 943.42,
+      },
+      Object {
+        "amount": 0.11199,
+        "price": 880,
+      },
+      Object {
+        "amount": 0.250019,
+        "price": 750,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": true,
+    "localTimestamp": 2019-11-01T00:00:06.811Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:06.811Z,
     "type": "book_change",
   },
   Object {
     "asks": Array [],
     "bids": Array [
       Object {
-        "amount": 0.491271,
-        "price": 4041.18,
-      },
-      Object {
-        "amount": 0,
-        "price": 4039.71,
+        "amount": 0.043783,
+        "price": 8168.27,
       },
     ],
     "exchange": "binance-jersey",
     "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:02.355Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:02.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.226074,
-        "price": 7532.83,
-      },
-      Object {
-        "amount": 0,
-        "price": 7607.25,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.42924,
-        "price": 3621.2,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:02.356Z,
+    "localTimestamp": 2019-11-01T00:00:06.811Z,
     "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:02.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.134294,
-        "price": 4847.15,
-      },
-      Object {
-        "amount": 0,
-        "price": 4855.11,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:04.340Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:04.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.219369,
-        "price": 7526.84,
-      },
-      Object {
-        "amount": 0,
-        "price": 7532.83,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.425024,
-        "price": 3574.47,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:05.341Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:05.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3479.37,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:07.340Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:07.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0.226394,
-        "price": 3470.65,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:08.340Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:08.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7526.84,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:08.340Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:08.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3470.65,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:10.338Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:10.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.095613,
-        "price": 4871.08,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.298643,
-        "price": 3476.27,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:11.343Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:11.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.15757,
-        "price": 7350.94,
-      },
-      Object {
-        "amount": 0,
-        "price": 7435.86,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:11.343Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:11.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4871.08,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:13.340Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:13.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7350.94,
-      },
-      Object {
-        "amount": 0.153015,
-        "price": 7425.43,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:14.342Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:14.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4847.15,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3476.27,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:16.340Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:16.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.184668,
-        "price": 7377.51,
-      },
-      Object {
-        "amount": 0,
-        "price": 7425.43,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3574.47,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:17.340Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:17.332Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.086508,
-        "price": 4823.21,
-      },
-      Object {
-        "amount": 0,
-        "price": 4824.49,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.207469,
-        "price": 3495.39,
-      },
-      Object {
-        "amount": 0,
-        "price": 3492.02,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:19.341Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:19.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.243919,
-        "price": 7375.37,
-      },
-      Object {
-        "amount": 0,
-        "price": 7377.51,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.462262,
-        "price": 3572.55,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:20.340Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:20.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3495.39,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:22.340Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:22.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3572.55,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:23.340Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:23.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.132718,
-        "price": 4861.48,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.21769,
-        "price": 3495.18,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:23.340Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:23.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.091046,
-        "price": 4894.84,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.286523,
-        "price": 3495.88,
-      },
-      Object {
-        "amount": 0,
-        "price": 3495.18,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:25.340Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:25.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.168625,
-        "price": 7353.98,
-      },
-      Object {
-        "amount": 0,
-        "price": 7375.37,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3621.2,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:26.341Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:26.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.138267,
-        "price": 4890.92,
-      },
-      Object {
-        "amount": 0,
-        "price": 4894.84,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.222366,
-        "price": 3500.74,
-      },
-      Object {
-        "amount": 0,
-        "price": 3495.88,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:28.341Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:28.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.189467,
-        "price": 7456.96,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.386165,
-        "price": 3623.85,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:29.341Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:29.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3500.74,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:31.340Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:31.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.144313,
-        "price": 4885.11,
-      },
-      Object {
-        "amount": 0,
-        "price": 4890.92,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:32.341Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:32.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7456.96,
-      },
-      Object {
-        "amount": 0.242533,
-        "price": 7461.6,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.4184,
-        "price": 3583.01,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:32.342Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:32.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3512.44,
-      },
-      Object {
-        "amount": 0.243957,
-        "price": 3511.42,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:34.341Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:34.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7461.6,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3583.01,
-      },
-      Object {
-        "amount": 0.448917,
-        "price": 3582.09,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:35.341Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:35.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0.304971,
-        "price": 3517.46,
-      },
-      Object {
-        "amount": 0,
-        "price": 3511.42,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:37.340Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:37.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7353.98,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:38.341Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:38.333Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4885.11,
-      },
-      Object {
-        "amount": 0.103142,
-        "price": 4900.07,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3517.46,
-      },
-      Object {
-        "amount": 0.245466,
-        "price": 3509.42,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:40.341Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:40.334Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.14553,
-        "price": 7244.65,
-      },
-      Object {
-        "amount": 0,
-        "price": 7262.38,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3582.09,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:41.342Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:41.334Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0.210861,
-        "price": 3517.08,
-      },
-      Object {
-        "amount": 0,
-        "price": 3509.42,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:43.341Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:43.334Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0.442572,
-        "price": 3640.71,
-      },
-      Object {
-        "amount": 0,
-        "price": 3623.85,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:44.342Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:44.334Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3517.08,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:46.340Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:46.334Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.136106,
-        "price": 4883.99,
-      },
-      Object {
-        "amount": 0,
-        "price": 4900.07,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.29826,
-        "price": 3509.79,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:47.341Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:47.334Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7244.65,
-      },
-      Object {
-        "amount": 0.145281,
-        "price": 7329.88,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3640.71,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:47.341Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:47.334Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4883.99,
-      },
-      Object {
-        "amount": 0.148102,
-        "price": 4895.96,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.320964,
-        "price": 3493.11,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:49.341Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:49.334Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7329.88,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:50.342Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:50.334Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.131131,
-        "price": 4895.76,
-      },
-      Object {
-        "amount": 0,
-        "price": 4895.96,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.221735,
-        "price": 3479.21,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:52.341Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:52.335Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.194684,
-        "price": 7270.19,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:53.343Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:53.335Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4895.76,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3479.21,
-      },
-      Object {
-        "amount": 0.251379,
-        "price": 3479.08,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:55.343Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:55.335Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7270.19,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:56.342Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:56.335Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3479.08,
-      },
-      Object {
-        "amount": 0.31639,
-        "price": 3470.68,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:58.343Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:00:58.335Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.188852,
-        "price": 7282.73,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.422168,
-        "price": 3620.75,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:00:59.343Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:00:59.335Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4861.48,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:01.342Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:01.335Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 4041.18,
-      },
-      Object {
-        "amount": 0.454281,
-        "price": 4040.02,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:02.344Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:02.335Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7282.73,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.454286,
-        "price": 3580.09,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:02.345Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:02.336Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0.454801,
-        "price": 4706.48,
-      },
-      Object {
-        "amount": 0,
-        "price": 4696.92,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:03.344Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:03.335Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4823.21,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:04.343Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:04.335Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 4706.48,
-      },
-      Object {
-        "amount": 0.483462,
-        "price": 4697.02,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:04.343Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:04.335Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.146727,
-        "price": 7253.57,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3580.09,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:05.344Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:05.336Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.126531,
-        "price": 4813.27,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:07.344Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:07.336Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.184316,
-        "price": 7403.4,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3620.75,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:08.345Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:08.336Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.122637,
-        "price": 4851.82,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:10.344Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:10.337Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.219372,
-        "price": 7361.61,
-      },
-      Object {
-        "amount": 0,
-        "price": 7403.4,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:11.346Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:11.337Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3470.68,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:13.346Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:13.339Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.125594,
-        "price": 4850.5,
-      },
-      Object {
-        "amount": 0,
-        "price": 4851.82,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:14.346Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:14.339Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.173479,
-        "price": 7348.67,
-      },
-      Object {
-        "amount": 0,
-        "price": 7361.61,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:14.348Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:14.339Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.096047,
-        "price": 4883.42,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.23297,
-        "price": 3474.86,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:16.346Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:16.339Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7348.67,
-      },
-      Object {
-        "amount": 0.204192,
-        "price": 7428.64,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:17.349Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:17.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3474.86,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:19.347Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:19.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.13402,
-        "price": 4875.61,
-      },
-      Object {
-        "amount": 0,
-        "price": 4883.42,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.210485,
-        "price": 3474.33,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:20.348Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:20.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.214551,
-        "price": 7391.76,
-      },
-      Object {
-        "amount": 0,
-        "price": 7428.64,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:20.348Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:20.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4875.61,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:22.348Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:22.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.124209,
-        "price": 4888.54,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:23.348Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:23.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4888.54,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3474.33,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:26.349Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:26.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.231322,
-        "price": 7346.36,
-      },
-      Object {
-        "amount": 0,
-        "price": 7391.76,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:26.349Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:26.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4850.5,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:28.347Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:28.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.139805,
-        "price": 4848.38,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:29.349Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:29.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3493.11,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:31.347Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:31.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4848.38,
-      },
-      Object {
-        "amount": 0.11295,
-        "price": 4854.6,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:32.348Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:32.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7346.36,
-      },
-      Object {
-        "amount": 0.226867,
-        "price": 7378.03,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:32.349Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:32.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.120099,
-        "price": 4879.84,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:34.347Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:34.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7378.03,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.385591,
-        "price": 3627.15,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:35.349Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:35.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4879.84,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3509.79,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:37.347Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:37.340Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.133494,
-        "price": 4897.37,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.289068,
-        "price": 3515.77,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:38.350Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:38.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.170212,
-        "price": 7362.01,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.445464,
-        "price": 3636.79,
-      },
-      Object {
-        "amount": 0,
-        "price": 3627.15,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:38.351Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:38.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.168723,
-        "price": 7359.26,
-      },
-      Object {
-        "amount": 0,
-        "price": 7362.01,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3636.79,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:41.349Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:41.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.119402,
-        "price": 4886.25,
-      },
-      Object {
-        "amount": 0,
-        "price": 4897.37,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 3515.77,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:41.350Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:41.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4886.25,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:43.349Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:43.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7359.26,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:44.349Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:44.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.125101,
-        "price": 4889.85,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.273745,
-        "price": 3512.63,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:44.350Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:44.341Z,
+    "timestamp": 2019-11-01T00:00:06.805Z,
     "type": "book_change",
   },
   Object {
@@ -24430,124 +24916,161 @@ Array [
     "bids": Array [
       Object {
         "amount": 0,
-        "price": 3512.63,
+        "price": 7042.04,
       },
     ],
     "exchange": "binance-jersey",
     "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:46.349Z,
+    "localTimestamp": 2019-11-01T00:00:07.311Z,
     "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:46.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.175628,
-        "price": 7365.77,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:47.349Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:47.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4889.85,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:49.349Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:49.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.119943,
-        "price": 4888.09,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.287344,
-        "price": 3514.59,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:50.349Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:50.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.197773,
-        "price": 7503.13,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:50.350Z,
-    "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:50.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4888.09,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:52.348Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:52.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.125512,
-        "price": 4882.05,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:53.348Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:53.341Z,
+    "timestamp": 2019-11-01T00:00:07.305Z,
     "type": "book_change",
   },
   Object {
     "asks": Array [],
     "bids": Array [
       Object {
-        "amount": 0.409809,
-        "price": 3640.23,
+        "amount": 0.008475,
+        "price": 7042,
       },
     ],
     "exchange": "binance-jersey",
     "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:53.350Z,
+    "localTimestamp": 2019-11-01T00:00:07.411Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:07.405Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1,
+        "price": 8183.77,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:08.011Z,
     "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:53.341Z,
+    "timestamp": 2019-11-01T00:00:08.005Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.008197,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:09.013Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:09.007Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.180913,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 0,
+        "price": 6975.01,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:09.113Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:09.107Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.027087,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 1.228838,
+        "price": 6975.01,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:09.313Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:09.307Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.25076,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 0,
+        "price": 6975.01,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:09.513Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:09.507Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.05,
+        "price": 7187,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:09.814Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:09.807Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.251853,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:10.014Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:10.007Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.025769,
+        "price": 7077.01,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:10.614Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:10.607Z,
     "type": "book_change",
   },
   Object {
@@ -24555,131 +25078,1452 @@ Array [
     "bids": Array [
       Object {
         "amount": 0,
-        "price": 3514.59,
+        "price": 8209.26,
+      },
+      Object {
+        "amount": 0.041799,
+        "price": 8208.09,
       },
     ],
     "exchange": "binance-jersey",
     "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:55.349Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:55.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 4882.05,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 4040.02,
-      },
-      Object {
-        "amount": 0.461827,
-        "price": 4021.79,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:56.349Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:56.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7503.13,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 4697.02,
-      },
-      Object {
-        "amount": 0,
-        "price": 3640.23,
-      },
-    ],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:56.349Z,
+    "localTimestamp": 2019-11-01T00:00:10.614Z,
     "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:56.341Z,
+    "timestamp": 2019-11-01T00:00:10.607Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.021136,
+        "price": 7103.82,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7077.37,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:10.713Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:10.707Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.034362,
+        "price": 8239.11,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:10.713Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:10.707Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 7104.18,
+      },
+      Object {
+        "amount": 0,
+        "price": 7171,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:10.813Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:10.807Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 8240.28,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:10.813Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:10.807Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 7104.17,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:11.414Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:11.407Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.075481,
+        "price": 7103.81,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:11.513Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:11.507Z,
     "type": "book_change",
   },
   Object {
     "asks": Array [],
     "bids": Array [
       Object {
-        "amount": 0.496903,
-        "price": 4694.7,
+        "amount": 0,
+        "price": 8168.27,
       },
     ],
     "exchange": "binance-jersey",
     "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:57.348Z,
+    "localTimestamp": 2019-11-01T00:00:11.614Z,
     "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:01:57.341Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.09263,
-        "price": 4881.15,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:01:59.349Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:01:59.342Z,
+    "timestamp": 2019-11-01T00:00:11.608Z,
     "type": "book_change",
   },
   Object {
     "asks": Array [
       Object {
         "amount": 0,
-        "price": 4881.15,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:02:01.350Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-05-01T00:02:01.342Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 7365.77,
-      },
-      Object {
-        "amount": 0.189492,
-        "price": 7387.11,
+        "price": 8228.79,
       },
     ],
     "bids": Array [
       Object {
-        "amount": 0.439946,
-        "price": 3618.38,
+        "amount": 0.043783,
+        "price": 8168.23,
       },
     ],
     "exchange": "binance-jersey",
     "isSnapshot": false,
-    "localTimestamp": 2019-05-01T00:02:02.350Z,
+    "localTimestamp": 2019-11-01T00:00:11.815Z,
     "symbol": "BTCEUR",
-    "timestamp": 2019-05-01T00:02:02.342Z,
+    "timestamp": 2019-11-01T00:00:11.809Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 6171.41,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:11.915Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:11.909Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7042,
+      },
+      Object {
+        "amount": 0.02818,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:12.015Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:12.009Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.110173,
+        "price": 8228.75,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:12.015Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:12.009Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.180862,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:12.116Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:12.109Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.008475,
+        "price": 7042.04,
+      },
+      Object {
+        "amount": 1.180862,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 0,
+        "price": 6925.01,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:12.215Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:12.209Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7042.04,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:12.316Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:12.310Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 8209.27,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:12.316Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:12.310Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.008475,
+        "price": 7042,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:12.415Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:12.409Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.022475,
+        "price": 8208.1,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:12.416Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:12.409Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.253244,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:12.615Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:12.609Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 8168.23,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:12.616Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:12.609Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.079484,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:12.716Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:12.710Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.180835,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:12.817Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:12.811Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 8228.75,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 0.043849,
+        "price": 8155.98,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:12.817Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:12.811Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.110173,
+        "price": 8228.79,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:13.017Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:13.011Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.255804,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:13.217Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:13.211Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.154453,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:13.318Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:13.311Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7077.38,
+      },
+      Object {
+        "amount": 0.027089,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 1.2339,
+        "price": 6975.01,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:13.517Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:13.511Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 8155.98,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:13.518Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:13.511Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.255785,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 0,
+        "price": 6975.01,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:13.617Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:13.611Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.043789,
+        "price": 8167.07,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:13.618Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:13.611Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.1,
+        "price": 7187,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 1.395286,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:13.818Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:13.812Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.16659,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:13.919Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:13.912Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.268166,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:14.118Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:14.112Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7042,
+      },
+      Object {
+        "amount": 0.308068,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:14.319Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:14.312Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.008475,
+        "price": 7041.63,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:14.418Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:14.412Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.007102,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:14.518Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:14.512Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.282487,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 0,
+        "price": 6968.9,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:14.618Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:14.612Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 1.416797,
+        "price": 6968.9,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:15.318Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:15.312Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.05,
+        "price": 7187,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:15.418Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:15.412Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.409606,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 0,
+        "price": 6968.9,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:15.518Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:15.512Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 8167.07,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:15.519Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:15.512Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.043789,
+        "price": 8167.11,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:15.618Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:15.612Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.415656,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:16.519Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:16.513Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.288536,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:16.619Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:16.613Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 1.422877,
+        "price": 6968.9,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:17.319Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:17.313Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.415656,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 0,
+        "price": 6968.9,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:17.419Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:17.413Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.03058,
+        "price": 7076.11,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:17.522Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:17.513Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 8167.11,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:17.522Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:17.513Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.02508,
+        "price": 7102.92,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7077.01,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:17.619Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:17.613Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 8208.09,
+      },
+      Object {
+        "amount": 0.02861,
+        "price": 8207.04,
+      },
+      Object {
+        "amount": 0.043789,
+        "price": 8167.07,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:17.619Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:17.613Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 7103.82,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:17.720Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:17.713Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.023517,
+        "price": 8238.06,
+      },
+      Object {
+        "amount": 0,
+        "price": 8239.11,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:17.720Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:17.713Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7041.63,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:18.319Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:18.313Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.008476,
+        "price": 7040.74,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:18.419Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:18.413Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 7103.81,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:18.520Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:18.513Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.075481,
+        "price": 7102.91,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:18.620Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:18.614Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 8167.07,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:18.720Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:18.714Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.043789,
+        "price": 8167.11,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:18.920Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:18.914Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.05,
+        "price": 7175,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:20.521Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:20.515Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 0.027092,
+        "price": 6975.01,
+      },
+      Object {
+        "amount": 1.368144,
+        "price": 6968.9,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:21.021Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:21.015Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 6975.01,
+      },
+      Object {
+        "amount": 0,
+        "price": 6968.9,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:21.121Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:21.115Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.515299,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:21.222Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:21.215Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7040.74,
+      },
+      Object {
+        "amount": 0,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:21.321Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:21.315Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.008476,
+        "price": 7040.78,
+      },
+      Object {
+        "amount": 1.523029,
+        "price": 6968.9,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:21.421Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:21.415Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 7102.91,
+      },
+      Object {
+        "amount": 0,
+        "price": 7187,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 1.515299,
+        "price": 7004.45,
+      },
+      Object {
+        "amount": 0,
+        "price": 6968.9,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:21.521Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:21.515Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 8183.77,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:21.521Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:21.515Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.075481,
+        "price": 7102.87,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:21.622Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:21.615Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7040.78,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:22.322Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:22.316Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.008476,
+        "price": 7040.74,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:22.422Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:22.416Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 7102.87,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:22.522Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:22.516Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.075481,
+        "price": 7102.91,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:22.722Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:22.716Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 8208.1,
+      },
+      Object {
+        "amount": 0.022478,
+        "price": 8207.05,
+      },
+      Object {
+        "amount": 0,
+        "price": 8167.11,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:22.722Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:22.716Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1,
+        "price": 8178.08,
+      },
+      Object {
+        "amount": 0.043849,
+        "price": 8155.98,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:22.922Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:22.916Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 1.516298,
+        "price": 7004.45,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:23.422Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:23.416Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 8155.98,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:23.522Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:23.516Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7076.11,
+      },
+      Object {
+        "amount": 0.036069,
+        "price": 7074.46,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:23.622Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:23.616Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 8207.04,
+      },
+      Object {
+        "amount": 0.026672,
+        "price": 8205.12,
+      },
+      Object {
+        "amount": 0.043795,
+        "price": 8166.02,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:23.623Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:23.616Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.029579,
+        "price": 7101.26,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:23.722Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:23.716Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.021922,
+        "price": 8236.14,
+      },
+      Object {
+        "amount": 0,
+        "price": 8238.06,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:23.722Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:23.716Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 7102.92,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 0.002827,
+        "price": 7074.47,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:23.822Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:23.816Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7040.74,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:24.322Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:24.316Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.008478,
+        "price": 7039.11,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:24.422Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:24.416Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 7102.91,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:24.521Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:24.516Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.075481,
+        "price": 7101.25,
+      },
+      Object {
+        "amount": 0.1,
+        "price": 7175,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:24.623Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:24.616Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 8166.02,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:24.722Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:24.716Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.043795,
+        "price": 8166.06,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:24.922Z,
+    "symbol": "BTCEUR",
+    "timestamp": 2019-11-01T00:00:24.916Z,
     "type": "book_change",
   },
 ]
