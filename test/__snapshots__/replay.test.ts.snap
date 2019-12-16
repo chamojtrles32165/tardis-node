@@ -296753,7 +296753,7 @@ Array [
     "markPrice": undefined,
     "openInterest": undefined,
     "symbol": "BTC-USD-SWAP",
-    "timestamp": 2019-04-01T00:00:02.374Z,
+    "timestamp": 2019-03-31T23:59:02.722Z,
     "type": "derivative_ticker",
   },
   Object {
@@ -300710,7 +300710,7 @@ Array [
     "markPrice": 4090.4,
     "openInterest": undefined,
     "symbol": "BTC-USD-SWAP",
-    "timestamp": 2019-04-01T00:00:16.178Z,
+    "timestamp": 2019-04-01T00:00:15.232Z,
     "type": "derivative_ticker",
   },
   Object {
