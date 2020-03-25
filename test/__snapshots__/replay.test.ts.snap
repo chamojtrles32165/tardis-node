@@ -121888,7 +121888,7 @@ Array [
     "isSnapshot": true,
     "localTimestamp": 2019-04-01T00:00:02.011Z,
     "symbol": "BTCEUR",
-    "timestamp": 2019-04-01T00:00:02.011Z,
+    "timestamp": 2019-04-01T00:00:01.000Z,
     "type": "book_change",
   },
   Object {
@@ -162952,7 +162952,7 @@ Array [
     "isSnapshot": true,
     "localTimestamp": 2019-04-01T00:00:02.196Z,
     "symbol": "BTCUSD",
-    "timestamp": 2019-04-01T00:00:02.196Z,
+    "timestamp": 2019-03-31T23:59:59.000Z,
     "type": "book_change",
   },
   Object {
