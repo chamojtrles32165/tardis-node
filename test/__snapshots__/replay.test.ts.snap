@@ -29383,187 +29383,6 @@ Array [
 exports[`replay replays normalized data for each supported exchange: bitflyer 1`] = `
 Array [
   Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 1021172,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "bitflyer",
-    "isSnapshot": false,
-    "localTimestamp": 2019-09-01T00:00:01.503Z,
-    "symbol": "BTC_JPY",
-    "timestamp": 2019-09-01T00:00:01.503Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 1021008,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "bitflyer",
-    "isSnapshot": false,
-    "localTimestamp": 2019-09-01T00:00:01.615Z,
-    "symbol": "BTC_JPY",
-    "timestamp": 2019-09-01T00:00:01.615Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 1020332,
-      },
-      Object {
-        "amount": 0.30000013,
-        "price": 1021299,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "bitflyer",
-    "isSnapshot": false,
-    "localTimestamp": 2019-09-01T00:00:01.805Z,
-    "symbol": "BTC_JPY",
-    "timestamp": 2019-09-01T00:00:01.805Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0.08,
-        "price": 998543,
-      },
-      Object {
-        "amount": 0,
-        "price": 1019615,
-      },
-      Object {
-        "amount": 0.2500029,
-        "price": 1019616,
-      },
-    ],
-    "exchange": "bitflyer",
-    "isSnapshot": false,
-    "localTimestamp": 2019-09-01T00:00:01.914Z,
-    "symbol": "BTC_JPY",
-    "timestamp": 2019-09-01T00:00:01.914Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.2499971,
-        "price": 1020933,
-      },
-      Object {
-        "amount": 0,
-        "price": 1020837,
-      },
-      Object {
-        "amount": 0.514,
-        "price": 1020526,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0.512,
-        "price": 1019635,
-      },
-    ],
-    "exchange": "bitflyer",
-    "isSnapshot": false,
-    "localTimestamp": 2019-09-01T00:00:02.037Z,
-    "symbol": "BTC_JPY",
-    "timestamp": 2019-09-01T00:00:02.037Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 1019616,
-      },
-    ],
-    "exchange": "bitflyer",
-    "isSnapshot": false,
-    "localTimestamp": 2019-09-01T00:00:02.138Z,
-    "symbol": "BTC_JPY",
-    "timestamp": 2019-09-01T00:00:02.138Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.2,
-        "price": 1020331,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 0,
-        "price": 998546,
-      },
-    ],
-    "exchange": "bitflyer",
-    "isSnapshot": false,
-    "localTimestamp": 2019-09-01T00:00:03.595Z,
-    "symbol": "BTC_JPY",
-    "timestamp": 2019-09-01T00:00:03.595Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0,
-        "price": 1021599,
-      },
-      Object {
-        "amount": 0,
-        "price": 1020592,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "bitflyer",
-    "isSnapshot": false,
-    "localTimestamp": 2019-09-01T00:00:04.218Z,
-    "symbol": "BTC_JPY",
-    "timestamp": 2019-09-01T00:00:04.218Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 2.48,
-        "price": 1024755,
-      },
-      Object {
-        "amount": 0,
-        "price": 1020526,
-      },
-      Object {
-        "amount": 0,
-        "price": 1021300,
-      },
-      Object {
-        "amount": 0,
-        "price": 1020331,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "bitflyer",
-    "isSnapshot": false,
-    "localTimestamp": 2019-09-01T00:00:04.331Z,
-    "symbol": "BTC_JPY",
-    "timestamp": 2019-09-01T00:00:04.331Z,
-    "type": "book_change",
-  },
-  Object {
     "amount": 0.01,
     "exchange": "bitflyer",
     "id": "1246448971",
@@ -33516,6 +33335,196 @@ Array [
     "symbol": "BTC_JPY",
     "timestamp": 2019-09-01T00:00:22.163Z,
     "type": "trade",
+  },
+  Object {
+    "amount": 0.15,
+    "exchange": "bitflyer",
+    "id": "1246449599",
+    "localTimestamp": 2019-09-01T00:00:22.611Z,
+    "price": 1019694,
+    "side": "sell",
+    "symbol": "BTC_JPY",
+    "timestamp": 2019-09-01T00:00:22.163Z,
+    "type": "trade",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 1020001,
+      },
+      Object {
+        "amount": 0,
+        "price": 1020000,
+      },
+      Object {
+        "amount": 0,
+        "price": 1019763,
+      },
+      Object {
+        "amount": 0.05,
+        "price": 1019694,
+      },
+      Object {
+        "amount": 0,
+        "price": 1019501,
+      },
+      Object {
+        "amount": 0,
+        "price": 1019693,
+      },
+      Object {
+        "amount": 0,
+        "price": 1018787,
+      },
+    ],
+    "exchange": "bitflyer",
+    "isSnapshot": false,
+    "localTimestamp": 2019-09-01T00:00:22.622Z,
+    "symbol": "BTC_JPY",
+    "timestamp": 2019-09-01T00:00:22.622Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0.30000013,
+        "price": 1019187,
+      },
+    ],
+    "exchange": "bitflyer",
+    "isSnapshot": false,
+    "localTimestamp": 2019-09-01T00:00:22.956Z,
+    "symbol": "BTC_JPY",
+    "timestamp": 2019-09-01T00:00:22.956Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 1021319,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 1019419,
+      },
+    ],
+    "exchange": "bitflyer",
+    "isSnapshot": false,
+    "localTimestamp": 2019-09-01T00:00:23.065Z,
+    "symbol": "BTC_JPY",
+    "timestamp": 2019-09-01T00:00:23.065Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 1019660,
+      },
+    ],
+    "exchange": "bitflyer",
+    "isSnapshot": false,
+    "localTimestamp": 2019-09-01T00:00:23.176Z,
+    "symbol": "BTC_JPY",
+    "timestamp": 2019-09-01T00:00:23.176Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.248,
+        "price": 1020471,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "bitflyer",
+    "isSnapshot": false,
+    "localTimestamp": 2019-09-01T00:00:23.281Z,
+    "symbol": "BTC_JPY",
+    "timestamp": 2019-09-01T00:00:23.281Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 1020475,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 0.010002,
+        "price": 1019720,
+      },
+      Object {
+        "amount": 0,
+        "price": 1019694,
+      },
+      Object {
+        "amount": 0.2,
+        "price": 1019088,
+      },
+      Object {
+        "amount": 0.01,
+        "price": 1019695,
+      },
+    ],
+    "exchange": "bitflyer",
+    "isSnapshot": false,
+    "localTimestamp": 2019-09-01T00:00:23.393Z,
+    "symbol": "BTC_JPY",
+    "timestamp": 2019-09-01T00:00:23.393Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0.30000013,
+        "price": 1021205,
+      },
+      Object {
+        "amount": 0.01,
+        "price": 1020474,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 0.2,
+        "price": 1019631,
+      },
+      Object {
+        "amount": 0,
+        "price": 1018845,
+      },
+    ],
+    "exchange": "bitflyer",
+    "isSnapshot": false,
+    "localTimestamp": 2019-09-01T00:00:23.502Z,
+    "symbol": "BTC_JPY",
+    "timestamp": 2019-09-01T00:00:23.502Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 1020632,
+      },
+    ],
+    "bids": Array [],
+    "exchange": "bitflyer",
+    "isSnapshot": false,
+    "localTimestamp": 2019-09-01T00:00:23.758Z,
+    "symbol": "BTC_JPY",
+    "timestamp": 2019-09-01T00:00:23.758Z,
+    "type": "book_change",
   },
 ]
 `;
