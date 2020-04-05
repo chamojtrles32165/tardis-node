@@ -216653,8 +216653,8 @@ Array [
         "price": 119,
       },
       Object {
-        "amount": 0,
-        "price": 0,
+        "amount": undefined,
+        "price": undefined,
       },
     ],
     "depth": 2,
@@ -216720,8 +216720,8 @@ Array [
         "price": 119,
       },
       Object {
-        "amount": 0,
-        "price": 0,
+        "amount": undefined,
+        "price": undefined,
       },
     ],
     "depth": 2,
@@ -216780,8 +216780,8 @@ Array [
         "price": 119,
       },
       Object {
-        "amount": 0,
-        "price": 0,
+        "amount": undefined,
+        "price": undefined,
       },
     ],
     "depth": 2,
