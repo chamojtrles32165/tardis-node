@@ -262054,7 +262054,7 @@ Array [
     "isSnapshot": true,
     "localTimestamp": 2019-07-01T00:00:02.312Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:02.312Z,
+    "timestamp": 2019-07-01T00:00:00.563Z,
     "type": "book_change",
   },
   Object {
@@ -270066,7 +270066,7 @@ Array [
     "isSnapshot": true,
     "localTimestamp": 2019-07-01T00:00:02.325Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:02.325Z,
+    "timestamp": 2019-07-01T00:00:00.999Z,
     "type": "book_change",
   },
   Object {
@@ -270081,7 +270081,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.435Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:02.435Z,
+    "timestamp": 2019-07-01T00:00:00.999Z,
     "type": "book_change",
   },
   Object {
@@ -270109,7 +270109,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.435Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:02.435Z,
+    "timestamp": 2019-07-01T00:00:01.183Z,
     "type": "book_change",
   },
   Object {
@@ -270149,7 +270149,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.435Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:02.435Z,
+    "timestamp": 2019-07-01T00:00:01.339Z,
     "type": "book_change",
   },
   Object {
@@ -270164,7 +270164,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.435Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:02.435Z,
+    "timestamp": 2019-07-01T00:00:01.437Z,
     "type": "book_change",
   },
   Object {
@@ -270183,7 +270183,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.437Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:02.437Z,
+    "timestamp": 2019-07-01T00:00:01.654Z,
     "type": "book_change",
   },
   Object {
@@ -270219,7 +270219,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.437Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:02.437Z,
+    "timestamp": 2019-07-01T00:00:01.878Z,
     "type": "book_change",
   },
   Object {
@@ -270259,7 +270259,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.438Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:02.438Z,
+    "timestamp": 2019-07-01T00:00:02.041Z,
     "type": "book_change",
   },
   Object {
@@ -270291,7 +270291,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.445Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:02.445Z,
+    "timestamp": 2019-07-01T00:00:02.073Z,
     "type": "book_change",
   },
   Object {
@@ -270306,7 +270306,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.593Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:02.593Z,
+    "timestamp": 2019-07-01T00:00:02.281Z,
     "type": "book_change",
   },
   Object {
@@ -270330,7 +270330,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.598Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:02.598Z,
+    "timestamp": 2019-07-01T00:00:02.311Z,
     "type": "book_change",
   },
   Object {
@@ -270370,7 +270370,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.674Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:02.674Z,
+    "timestamp": 2019-07-01T00:00:02.450Z,
     "type": "book_change",
   },
   Object {
@@ -270385,7 +270385,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.728Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:02.728Z,
+    "timestamp": 2019-07-01T00:00:02.512Z,
     "type": "book_change",
   },
   Object {
@@ -270400,7 +270400,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.728Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:02.728Z,
+    "timestamp": 2019-07-01T00:00:02.515Z,
     "type": "book_change",
   },
   Object {
@@ -270415,7 +270415,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.950Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:02.950Z,
+    "timestamp": 2019-07-01T00:00:02.677Z,
     "type": "book_change",
   },
   Object {
@@ -270443,7 +270443,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:02.950Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:02.950Z,
+    "timestamp": 2019-07-01T00:00:02.717Z,
     "type": "book_change",
   },
   Object {
@@ -270483,7 +270483,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:03.084Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:03.084Z,
+    "timestamp": 2019-07-01T00:00:02.897Z,
     "type": "book_change",
   },
   Object {
@@ -270498,7 +270498,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:03.251Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:03.251Z,
+    "timestamp": 2019-07-01T00:00:02.965Z,
     "type": "book_change",
   },
   Object {
@@ -270529,7 +270529,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:03.397Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:03.397Z,
+    "timestamp": 2019-07-01T00:00:03.228Z,
     "type": "book_change",
   },
   Object {
@@ -270563,7 +270563,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:03.559Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:03.559Z,
+    "timestamp": 2019-07-01T00:00:03.291Z,
     "type": "book_change",
   },
   Object {
@@ -270599,7 +270599,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:03.673Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:03.673Z,
+    "timestamp": 2019-07-01T00:00:03.388Z,
     "type": "book_change",
   },
   Object {
@@ -270614,7 +270614,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:03.800Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:03.800Z,
+    "timestamp": 2019-07-01T00:00:03.521Z,
     "type": "book_change",
   },
   Object {
@@ -270629,7 +270629,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:03.800Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:03.800Z,
+    "timestamp": 2019-07-01T00:00:03.522Z,
     "type": "book_change",
   },
   Object {
@@ -270644,7 +270644,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:03.900Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:03.900Z,
+    "timestamp": 2019-07-01T00:00:03.529Z,
     "type": "book_change",
   },
   Object {
@@ -270672,7 +270672,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:03.909Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:03.909Z,
+    "timestamp": 2019-07-01T00:00:03.668Z,
     "type": "book_change",
   },
   Object {
@@ -270716,7 +270716,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:05.183Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:05.183Z,
+    "timestamp": 2019-07-01T00:00:04.975Z,
     "type": "book_change",
   },
   Object {
@@ -270735,7 +270735,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:05.183Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:05.183Z,
+    "timestamp": 2019-07-01T00:00:04.980Z,
     "type": "book_change",
   },
   Object {
@@ -270763,7 +270763,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:05.273Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:05.273Z,
+    "timestamp": 2019-07-01T00:00:05.025Z,
     "type": "book_change",
   },
   Object {
@@ -270787,7 +270787,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:05.470Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:05.470Z,
+    "timestamp": 2019-07-01T00:00:05.169Z,
     "type": "book_change",
   },
   Object {
@@ -270839,7 +270839,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:05.578Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:05.578Z,
+    "timestamp": 2019-07-01T00:00:05.265Z,
     "type": "book_change",
   },
   Object {
@@ -270867,7 +270867,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:05.594Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:05.594Z,
+    "timestamp": 2019-07-01T00:00:05.364Z,
     "type": "book_change",
   },
   Object {
@@ -270902,7 +270902,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:05.639Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:05.639Z,
+    "timestamp": 2019-07-01T00:00:05.409Z,
     "type": "book_change",
   },
   Object {
@@ -270933,7 +270933,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:05.781Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:05.781Z,
+    "timestamp": 2019-07-01T00:00:05.433Z,
     "type": "book_change",
   },
   Object {
@@ -271069,7 +271069,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:06.046Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:06.046Z,
+    "timestamp": 2019-07-01T00:00:05.855Z,
     "type": "book_change",
   },
   Object {
@@ -271089,7 +271089,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:06.046Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:06.046Z,
+    "timestamp": 2019-07-01T00:00:05.856Z,
     "type": "book_change",
   },
   Object {
@@ -271116,7 +271116,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:06.209Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:06.209Z,
+    "timestamp": 2019-07-01T00:00:05.906Z,
     "type": "book_change",
   },
   Object {
@@ -271148,7 +271148,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:06.302Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:06.302Z,
+    "timestamp": 2019-07-01T00:00:06.062Z,
     "type": "book_change",
   },
   Object {
@@ -271163,7 +271163,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:06.356Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:06.356Z,
+    "timestamp": 2019-07-01T00:00:06.092Z,
     "type": "book_change",
   },
   Object {
@@ -271207,7 +271207,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:06.363Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:06.363Z,
+    "timestamp": 2019-07-01T00:00:06.133Z,
     "type": "book_change",
   },
   Object {
@@ -271247,7 +271247,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:06.473Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:06.473Z,
+    "timestamp": 2019-07-01T00:00:06.249Z,
     "type": "book_change",
   },
   Object {
@@ -271278,7 +271278,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:06.533Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:06.533Z,
+    "timestamp": 2019-07-01T00:00:06.330Z,
     "type": "book_change",
   },
   Object {
@@ -271305,7 +271305,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:06.711Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:06.711Z,
+    "timestamp": 2019-07-01T00:00:06.438Z,
     "type": "book_change",
   },
   Object {
@@ -271320,7 +271320,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:06.829Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:06.829Z,
+    "timestamp": 2019-07-01T00:00:06.553Z,
     "type": "book_change",
   },
   Object {
@@ -271360,7 +271360,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:06.956Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:06.956Z,
+    "timestamp": 2019-07-01T00:00:06.756Z,
     "type": "book_change",
   },
   Object {
@@ -271400,7 +271400,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:07.097Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:07.097Z,
+    "timestamp": 2019-07-01T00:00:06.895Z,
     "type": "book_change",
   },
   Object {
@@ -271424,7 +271424,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:07.210Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:07.210Z,
+    "timestamp": 2019-07-01T00:00:07.019Z,
     "type": "book_change",
   },
   Object {
@@ -271447,7 +271447,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:07.330Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:07.330Z,
+    "timestamp": 2019-07-01T00:00:07.037Z,
     "type": "book_change",
   },
   Object {
@@ -271470,7 +271470,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:07.575Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:07.575Z,
+    "timestamp": 2019-07-01T00:00:07.320Z,
     "type": "book_change",
   },
   Object {
@@ -271485,7 +271485,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:07.885Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:07.885Z,
+    "timestamp": 2019-07-01T00:00:07.679Z,
     "type": "book_change",
   },
   Object {
@@ -271500,7 +271500,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:07.993Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:07.993Z,
+    "timestamp": 2019-07-01T00:00:07.747Z,
     "type": "book_change",
   },
   Object {
@@ -271523,7 +271523,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:08.095Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:08.095Z,
+    "timestamp": 2019-07-01T00:00:07.888Z,
     "type": "book_change",
   },
   Object {
@@ -271560,7 +271560,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:08.253Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:08.253Z,
+    "timestamp": 2019-07-01T00:00:07.937Z,
     "type": "book_change",
   },
   Object {
@@ -271592,7 +271592,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:08.257Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:08.257Z,
+    "timestamp": 2019-07-01T00:00:08.012Z,
     "type": "book_change",
   },
   Object {
@@ -271607,7 +271607,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:08.352Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:08.352Z,
+    "timestamp": 2019-07-01T00:00:08.086Z,
     "type": "book_change",
   },
   Object {
@@ -271651,7 +271651,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:08.369Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:08.369Z,
+    "timestamp": 2019-07-01T00:00:08.177Z,
     "type": "book_change",
   },
   Object {
@@ -271666,7 +271666,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:08.517Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:08.517Z,
+    "timestamp": 2019-07-01T00:00:08.253Z,
     "type": "book_change",
   },
   Object {
@@ -271702,7 +271702,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:08.530Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:08.530Z,
+    "timestamp": 2019-07-01T00:00:08.300Z,
     "type": "book_change",
   },
   Object {
@@ -271722,7 +271722,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:08.905Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:08.905Z,
+    "timestamp": 2019-07-01T00:00:08.719Z,
     "type": "book_change",
   },
   Object {
@@ -271737,7 +271737,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:09.037Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:09.037Z,
+    "timestamp": 2019-07-01T00:00:08.771Z,
     "type": "book_change",
   },
   Object {
@@ -271765,7 +271765,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:09.053Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:09.053Z,
+    "timestamp": 2019-07-01T00:00:08.845Z,
     "type": "book_change",
   },
   Object {
@@ -271784,7 +271784,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:09.148Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:09.148Z,
+    "timestamp": 2019-07-01T00:00:08.904Z,
     "type": "book_change",
   },
   Object {
@@ -271820,7 +271820,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:09.159Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:09.159Z,
+    "timestamp": 2019-07-01T00:00:08.970Z,
     "type": "book_change",
   },
   Object {
@@ -271852,7 +271852,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:09.279Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:09.279Z,
+    "timestamp": 2019-07-01T00:00:09.053Z,
     "type": "book_change",
   },
   Object {
@@ -271867,7 +271867,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:09.279Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:09.279Z,
+    "timestamp": 2019-07-01T00:00:09.063Z,
     "type": "book_change",
   },
   Object {
@@ -271886,7 +271886,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:09.323Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:09.323Z,
+    "timestamp": 2019-07-01T00:00:09.088Z,
     "type": "book_change",
   },
   Object {
@@ -271905,7 +271905,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:09.324Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:09.324Z,
+    "timestamp": 2019-07-01T00:00:09.094Z,
     "type": "book_change",
   },
   Object {
@@ -271924,7 +271924,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:09.382Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:09.382Z,
+    "timestamp": 2019-07-01T00:00:09.140Z,
     "type": "book_change",
   },
   Object {
@@ -271939,7 +271939,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:09.497Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:09.497Z,
+    "timestamp": 2019-07-01T00:00:09.259Z,
     "type": "book_change",
   },
   Object {
@@ -271966,7 +271966,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:09.709Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:09.709Z,
+    "timestamp": 2019-07-01T00:00:09.437Z,
     "type": "book_change",
   },
   Object {
@@ -271998,7 +271998,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:09.791Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:09.791Z,
+    "timestamp": 2019-07-01T00:00:09.511Z,
     "type": "book_change",
   },
   Object {
@@ -272034,7 +272034,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:09.903Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:09.903Z,
+    "timestamp": 2019-07-01T00:00:09.655Z,
     "type": "book_change",
   },
   Object {
@@ -272049,7 +272049,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:10.026Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:10.026Z,
+    "timestamp": 2019-07-01T00:00:09.714Z,
     "type": "book_change",
   },
   Object {
@@ -272068,7 +272068,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:10.208Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:10.208Z,
+    "timestamp": 2019-07-01T00:00:09.951Z,
     "type": "book_change",
   },
   Object {
@@ -272092,7 +272092,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:10.320Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:10.320Z,
+    "timestamp": 2019-07-01T00:00:10.103Z,
     "type": "book_change",
   },
   Object {
@@ -272127,7 +272127,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:10.445Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:10.445Z,
+    "timestamp": 2019-07-01T00:00:10.209Z,
     "type": "book_change",
   },
   Object {
@@ -272163,7 +272163,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:10.574Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:10.574Z,
+    "timestamp": 2019-07-01T00:00:10.320Z,
     "type": "book_change",
   },
   Object {
@@ -272191,7 +272191,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:10.653Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:10.653Z,
+    "timestamp": 2019-07-01T00:00:10.438Z,
     "type": "book_change",
   },
   Object {
@@ -272223,7 +272223,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:10.822Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:10.822Z,
+    "timestamp": 2019-07-01T00:00:10.619Z,
     "type": "book_change",
   },
   Object {
@@ -272255,7 +272255,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:10.959Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:10.959Z,
+    "timestamp": 2019-07-01T00:00:10.720Z,
     "type": "book_change",
   },
   Object {
@@ -272274,7 +272274,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:11.084Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:11.084Z,
+    "timestamp": 2019-07-01T00:00:10.858Z,
     "type": "book_change",
   },
   Object {
@@ -272300,7 +272300,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:11.190Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:11.190Z,
+    "timestamp": 2019-07-01T00:00:10.881Z,
     "type": "book_change",
   },
   Object {
@@ -272323,7 +272323,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:11.279Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:11.279Z,
+    "timestamp": 2019-07-01T00:00:11.010Z,
     "type": "book_change",
   },
   Object {
@@ -272342,7 +272342,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:11.397Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:11.397Z,
+    "timestamp": 2019-07-01T00:00:11.142Z,
     "type": "book_change",
   },
   Object {
@@ -272366,7 +272366,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:11.508Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:11.508Z,
+    "timestamp": 2019-07-01T00:00:11.242Z,
     "type": "book_change",
   },
   Object {
@@ -272381,7 +272381,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:11.624Z,
     "symbol": "XBT/USD",
-    "timestamp": 2019-07-01T00:00:11.624Z,
+    "timestamp": 2019-07-01T00:00:11.397Z,
     "type": "book_change",
   },
   Object {
@@ -272401,7 +272401,7 @@ Array [
     "isSnapshot": false,
     "localTimestamp": 2019-07-01T00:00:11.759Z,
     "symbol": "XBT/JPY",
-    "timestamp": 2019-07-01T00:00:11.759Z,
+    "timestamp": 2019-07-01T00:00:11.430Z,
     "type": "book_change",
   },
 ]
