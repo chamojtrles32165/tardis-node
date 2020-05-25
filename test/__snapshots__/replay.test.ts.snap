@@ -283434,17 +283434,6 @@ Array [
     "type": "derivative_ticker",
   },
   Object {
-    "amount": 91,
-    "exchange": "okex-futures",
-    "id": "2578234853523461",
-    "localTimestamp": 2019-04-01T00:00:01.801Z,
-    "price": 4084.81,
-    "side": "sell",
-    "symbol": "BTC-USD-190405",
-    "timestamp": 2019-03-31T23:59:01.786Z,
-    "type": "trade",
-  },
-  Object {
     "exchange": "okex-futures",
     "fundingRate": undefined,
     "fundingTimestamp": undefined,
@@ -295253,6 +295242,330 @@ Array [
     "timestamp": 2019-04-01T00:00:25.330Z,
     "type": "derivative_ticker",
   },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 4084.07,
+      },
+      Object {
+        "amount": 15,
+        "price": 4084.08,
+      },
+      Object {
+        "amount": 0,
+        "price": 4084.09,
+      },
+      Object {
+        "amount": 4,
+        "price": 4084.68,
+      },
+      Object {
+        "amount": 0,
+        "price": 4085.18,
+      },
+      Object {
+        "amount": 0,
+        "price": 4085.19,
+      },
+      Object {
+        "amount": 0,
+        "price": 4085.41,
+      },
+      Object {
+        "amount": 0,
+        "price": 4085.53,
+      },
+      Object {
+        "amount": 4,
+        "price": 4085.56,
+      },
+      Object {
+        "amount": 0,
+        "price": 4085.64,
+      },
+      Object {
+        "amount": 0,
+        "price": 4085.78,
+      },
+      Object {
+        "amount": 20,
+        "price": 4085.91,
+      },
+      Object {
+        "amount": 0,
+        "price": 4086.05,
+      },
+      Object {
+        "amount": 21,
+        "price": 4086.25,
+      },
+      Object {
+        "amount": 7,
+        "price": 4086.36,
+      },
+      Object {
+        "amount": 0,
+        "price": 4086.4,
+      },
+      Object {
+        "amount": 0,
+        "price": 4086.42,
+      },
+      Object {
+        "amount": 7,
+        "price": 4086.56,
+      },
+      Object {
+        "amount": 7,
+        "price": 4086.58,
+      },
+      Object {
+        "amount": 0,
+        "price": 4086.73,
+      },
+      Object {
+        "amount": 52,
+        "price": 4086.84,
+      },
+      Object {
+        "amount": 2,
+        "price": 4086.85,
+      },
+      Object {
+        "amount": 68,
+        "price": 4087.93,
+      },
+      Object {
+        "amount": 2,
+        "price": 4088.41,
+      },
+      Object {
+        "amount": 2,
+        "price": 4088.42,
+      },
+      Object {
+        "amount": 0,
+        "price": 4088.62,
+      },
+      Object {
+        "amount": 0,
+        "price": 4088.85,
+      },
+      Object {
+        "amount": 4,
+        "price": 4103.69,
+      },
+      Object {
+        "amount": 4,
+        "price": 4104.06,
+      },
+      Object {
+        "amount": 9,
+        "price": 4233.08,
+      },
+      Object {
+        "amount": 85,
+        "price": 4237.5,
+      },
+      Object {
+        "amount": 255,
+        "price": 4250,
+      },
+      Object {
+        "amount": 2,
+        "price": 4250.11,
+      },
+      Object {
+        "amount": 11,
+        "price": 4267.54,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 4083.35,
+      },
+      Object {
+        "amount": 19,
+        "price": 4083,
+      },
+      Object {
+        "amount": 0,
+        "price": 4082.98,
+      },
+      Object {
+        "amount": 0,
+        "price": 4082.39,
+      },
+      Object {
+        "amount": 14,
+        "price": 4082.25,
+      },
+      Object {
+        "amount": 15,
+        "price": 4082.24,
+      },
+      Object {
+        "amount": 0,
+        "price": 4082.13,
+      },
+      Object {
+        "amount": 20,
+        "price": 4082.11,
+      },
+      Object {
+        "amount": 55,
+        "price": 4082.06,
+      },
+      Object {
+        "amount": 7,
+        "price": 4082.02,
+      },
+      Object {
+        "amount": 6,
+        "price": 4081.96,
+      },
+      Object {
+        "amount": 0,
+        "price": 4081.95,
+      },
+      Object {
+        "amount": 0,
+        "price": 4081.87,
+      },
+      Object {
+        "amount": 0,
+        "price": 4081.65,
+      },
+      Object {
+        "amount": 0,
+        "price": 4081.56,
+      },
+      Object {
+        "amount": 8,
+        "price": 4081.49,
+      },
+      Object {
+        "amount": 4,
+        "price": 4081.47,
+      },
+      Object {
+        "amount": 0,
+        "price": 4081.42,
+      },
+      Object {
+        "amount": 40,
+        "price": 4081.37,
+      },
+      Object {
+        "amount": 4,
+        "price": 4081.33,
+      },
+      Object {
+        "amount": 9,
+        "price": 4081.16,
+      },
+      Object {
+        "amount": 0,
+        "price": 4081.12,
+      },
+      Object {
+        "amount": 0,
+        "price": 4080.91,
+      },
+      Object {
+        "amount": 4,
+        "price": 4080.79,
+      },
+      Object {
+        "amount": 9,
+        "price": 4080.55,
+      },
+      Object {
+        "amount": 0,
+        "price": 4080.54,
+      },
+      Object {
+        "amount": 8,
+        "price": 4080.45,
+      },
+      Object {
+        "amount": 0,
+        "price": 4079.89,
+      },
+      Object {
+        "amount": 0,
+        "price": 4079.24,
+      },
+      Object {
+        "amount": 20,
+        "price": 4078.95,
+      },
+      Object {
+        "amount": 0,
+        "price": 4078.93,
+      },
+      Object {
+        "amount": 40,
+        "price": 4078.03,
+      },
+      Object {
+        "amount": 0,
+        "price": 4077.3,
+      },
+      Object {
+        "amount": 40,
+        "price": 4077.29,
+      },
+      Object {
+        "amount": 20,
+        "price": 4077.02,
+      },
+      Object {
+        "amount": 0,
+        "price": 4076.31,
+      },
+      Object {
+        "amount": 60,
+        "price": 4075.67,
+      },
+      Object {
+        "amount": 40,
+        "price": 4074.75,
+      },
+      Object {
+        "amount": 0,
+        "price": 4074.02,
+      },
+      Object {
+        "amount": 0,
+        "price": 4074.01,
+      },
+      Object {
+        "amount": 40,
+        "price": 4008.5,
+      },
+      Object {
+        "amount": 40,
+        "price": 4008.36,
+      },
+      Object {
+        "amount": 97,
+        "price": 4007,
+      },
+      Object {
+        "amount": 120,
+        "price": 4006,
+      },
+    ],
+    "exchange": "okex-futures",
+    "isSnapshot": false,
+    "localTimestamp": 2019-04-01T00:00:25.505Z,
+    "symbol": "BTC-USD-190405",
+    "timestamp": 2019-04-01T00:00:25.360Z,
+    "type": "book_change",
+  },
 ]
 `;
 
@@ -296883,17 +297196,6 @@ Array [
     "symbol": "BTC-USD-SWAP",
     "timestamp": 2019-03-31T23:59:02.722Z,
     "type": "derivative_ticker",
-  },
-  Object {
-    "amount": 44,
-    "exchange": "okex-swap",
-    "id": "202322746506944513",
-    "localTimestamp": 2019-04-01T00:00:02.374Z,
-    "price": 4092.1,
-    "side": "buy",
-    "symbol": "BTC-USD-SWAP",
-    "timestamp": 2019-03-31T23:58:10.871Z,
-    "type": "trade",
   },
   Object {
     "exchange": "okex-swap",
@@ -304709,6 +305011,126 @@ Array [
     "localTimestamp": 2019-04-01T00:00:28.431Z,
     "symbol": "BTC-USD-SWAP",
     "timestamp": 2019-04-01T00:00:28.152Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 7,
+        "price": 4092.6,
+      },
+      Object {
+        "amount": 20,
+        "price": 4093.2,
+      },
+      Object {
+        "amount": 0,
+        "price": 4093.5,
+      },
+      Object {
+        "amount": 0,
+        "price": 4095.2,
+      },
+      Object {
+        "amount": 0,
+        "price": 4095.6,
+      },
+      Object {
+        "amount": 0,
+        "price": 4111.5,
+      },
+      Object {
+        "amount": 222,
+        "price": 4200,
+      },
+      Object {
+        "amount": 21,
+        "price": 4205,
+      },
+      Object {
+        "amount": 20,
+        "price": 4208,
+      },
+      Object {
+        "amount": 64,
+        "price": 4210,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 199,
+        "price": 4089.5,
+      },
+      Object {
+        "amount": 32,
+        "price": 4089.4,
+      },
+      Object {
+        "amount": 0,
+        "price": 4087.5,
+      },
+      Object {
+        "amount": 0,
+        "price": 4086.8,
+      },
+      Object {
+        "amount": 5,
+        "price": 4086.7,
+      },
+      Object {
+        "amount": 0,
+        "price": 4081.6,
+      },
+      Object {
+        "amount": 40,
+        "price": 4070.5,
+      },
+      Object {
+        "amount": 387,
+        "price": 4070,
+      },
+      Object {
+        "amount": 0,
+        "price": 4068.5,
+      },
+      Object {
+        "amount": 40,
+        "price": 4067.6,
+      },
+      Object {
+        "amount": 93,
+        "price": 4067,
+      },
+      Object {
+        "amount": 0,
+        "price": 4065.6,
+      },
+      Object {
+        "amount": 2240,
+        "price": 4000,
+      },
+      Object {
+        "amount": 21,
+        "price": 3999.4,
+      },
+      Object {
+        "amount": 710,
+        "price": 3999,
+      },
+      Object {
+        "amount": 2,
+        "price": 3998.9,
+      },
+      Object {
+        "amount": 45,
+        "price": 3998.8,
+      },
+    ],
+    "exchange": "okex-swap",
+    "isSnapshot": false,
+    "localTimestamp": 2019-04-01T00:00:28.709Z,
+    "symbol": "BTC-USD-SWAP",
+    "timestamp": 2019-04-01T00:00:28.515Z,
     "type": "book_change",
   },
 ]
