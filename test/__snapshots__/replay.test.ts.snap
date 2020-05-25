@@ -13740,7 +13740,7 @@ Array [
         "price": 7167.2,
       },
       Object {
-        "amount": 0.1,
+        "amount": 0.05,
         "price": 7171,
       },
       Object {
@@ -15683,21 +15683,6 @@ Array [
     "localTimestamp": 2019-11-01T00:00:06.811Z,
     "symbol": "BTCGBP",
     "timestamp": 2019-11-01T00:00:06.811Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 0.05,
-        "price": 7171,
-      },
-    ],
-    "bids": Array [],
-    "exchange": "binance-jersey",
-    "isSnapshot": false,
-    "localTimestamp": 2019-11-01T00:00:06.811Z,
-    "symbol": "BTCGBP",
-    "timestamp": 2019-11-01T00:00:06.805Z,
     "type": "book_change",
   },
   Object {
@@ -18680,6 +18665,21 @@ Array [
     "localTimestamp": 2019-11-01T00:00:24.922Z,
     "symbol": "BTCEUR",
     "timestamp": 2019-11-01T00:00:24.916Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 7039.11,
+      },
+    ],
+    "exchange": "binance-jersey",
+    "isSnapshot": false,
+    "localTimestamp": 2019-11-01T00:00:25.322Z,
+    "symbol": "BTCGBP",
+    "timestamp": 2019-11-01T00:00:25.316Z,
     "type": "book_change",
   },
 ]
@@ -21801,32 +21801,16 @@ Array [
         "amount": 0.15,
         "price": 1667,
       },
-    ],
-    "exchange": "binance-us",
-    "isSnapshot": true,
-    "localTimestamp": 2019-10-01T00:00:14.554Z,
-    "symbol": "BTCUSDT",
-    "timestamp": 2019-10-01T00:00:14.554Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 1.668075,
-        "price": 8298.81,
-      },
-    ],
-    "bids": Array [
       Object {
         "amount": 0.382938,
         "price": 8295.91,
       },
     ],
     "exchange": "binance-us",
-    "isSnapshot": false,
+    "isSnapshot": true,
     "localTimestamp": 2019-10-01T00:00:14.554Z,
     "symbol": "BTCUSDT",
-    "timestamp": 2019-10-01T00:00:14.492Z,
+    "timestamp": 2019-10-01T00:00:14.554Z,
     "type": "book_change",
   },
   Object {
@@ -24037,6 +24021,30 @@ Array [
     "localTimestamp": 2019-10-01T00:00:27.041Z,
     "symbol": "BTCUSDT",
     "timestamp": 2019-10-01T00:00:27.001Z,
+    "type": "book_change",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 0,
+        "price": 8325.53,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 0,
+        "price": 8308.92,
+      },
+      Object {
+        "amount": 0.15,
+        "price": 8304.74,
+      },
+    ],
+    "exchange": "binance-us",
+    "isSnapshot": false,
+    "localTimestamp": 2019-10-01T00:00:27.141Z,
+    "symbol": "BTCUSD",
+    "timestamp": 2019-10-01T00:00:27.101Z,
     "type": "book_change",
   },
 ]
