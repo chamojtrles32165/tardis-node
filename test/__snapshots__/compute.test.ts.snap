@@ -25104,89 +25104,6 @@ Array [
         "amount": 247914,
         "price": 4093.5,
       },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 287094,
-        "price": 4091,
-      },
-      Object {
-        "amount": 85019,
-        "price": 4090.5,
-      },
-      Object {
-        "amount": 65864,
-        "price": 4090,
-      },
-      Object {
-        "amount": 260468,
-        "price": 4089.5,
-      },
-      Object {
-        "amount": 579148,
-        "price": 4089,
-      },
-    ],
-    "depth": 5,
-    "exchange": "bitmex",
-    "grouping": undefined,
-    "interval": 0,
-    "localTimestamp": 2019-04-01T00:00:02.680Z,
-    "name": "book_snapshot_5_0ms",
-    "symbol": "XBTUSD",
-    "timestamp": 2019-04-01T00:00:02.680Z,
-    "type": "book_snapshot",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 3340081,
-        "price": 4100,
-      },
-      Object {
-        "amount": 1829388,
-        "price": 4097,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 606779,
-        "price": 4080,
-      },
-      Object {
-        "amount": 315917,
-        "price": 4077,
-      },
-    ],
-    "exchange": "bitmex",
-    "isSnapshot": false,
-    "localTimestamp": 2019-04-01T00:00:04.021Z,
-    "symbol": "XBTUSD",
-    "timestamp": 2019-04-01T00:00:04.021Z,
-    "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 1710008,
-        "price": 4091.5,
-      },
-      Object {
-        "amount": 249329,
-        "price": 4092,
-      },
-      Object {
-        "amount": 176529,
-        "price": 4092.5,
-      },
-      Object {
-        "amount": 269656,
-        "price": 4093,
-      },
-      Object {
-        "amount": 247914,
-        "price": 4093.5,
-      },
       Object {
         "amount": 826929,
         "price": 4094,
@@ -25254,10 +25171,65 @@ Array [
     "exchange": "bitmex",
     "grouping": undefined,
     "interval": 1000,
-    "localTimestamp": 2019-04-01T00:00:04.021Z,
+    "localTimestamp": 2019-04-01T00:00:02.680Z,
     "name": "book_snapshot_10_1000ms",
     "symbol": "XBTUSD",
-    "timestamp": 2019-04-01T00:00:03.000Z,
+    "timestamp": 2019-04-01T00:00:02.680Z,
+    "type": "book_snapshot",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 1710008,
+        "price": 4091.5,
+      },
+      Object {
+        "amount": 249329,
+        "price": 4092,
+      },
+      Object {
+        "amount": 176529,
+        "price": 4092.5,
+      },
+      Object {
+        "amount": 269656,
+        "price": 4093,
+      },
+      Object {
+        "amount": 247914,
+        "price": 4093.5,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 287094,
+        "price": 4091,
+      },
+      Object {
+        "amount": 85019,
+        "price": 4090.5,
+      },
+      Object {
+        "amount": 65864,
+        "price": 4090,
+      },
+      Object {
+        "amount": 260468,
+        "price": 4089.5,
+      },
+      Object {
+        "amount": 579148,
+        "price": 4089,
+      },
+    ],
+    "depth": 5,
+    "exchange": "bitmex",
+    "grouping": undefined,
+    "interval": 0,
+    "localTimestamp": 2019-04-01T00:00:02.680Z,
+    "name": "book_snapshot_5_0ms",
+    "symbol": "XBTUSD",
+    "timestamp": 2019-04-01T00:00:02.680Z,
     "type": "book_snapshot",
   },
   Object {
@@ -25293,11 +25265,39 @@ Array [
     "exchange": "bitmex",
     "grouping": undefined,
     "interval": 100,
-    "localTimestamp": 2019-04-01T00:00:04.021Z,
+    "localTimestamp": 2019-04-01T00:00:02.680Z,
     "name": "book_snapshot_3_100ms",
     "symbol": "XBTUSD",
-    "timestamp": 2019-04-01T00:00:02.700Z,
+    "timestamp": 2019-04-01T00:00:02.680Z,
     "type": "book_snapshot",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 3340081,
+        "price": 4100,
+      },
+      Object {
+        "amount": 1829388,
+        "price": 4097,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 606779,
+        "price": 4080,
+      },
+      Object {
+        "amount": 315917,
+        "price": 4077,
+      },
+    ],
+    "exchange": "bitmex",
+    "isSnapshot": false,
+    "localTimestamp": 2019-04-01T00:00:04.021Z,
+    "symbol": "XBTUSD",
+    "timestamp": 2019-04-01T00:00:04.021Z,
+    "type": "book_change",
   },
   Object {
     "asks": Array [
@@ -219047,6 +219047,37 @@ Array [
         "amount": 1,
         "price": 120,
       },
+      Object {
+        "amount": 20,
+        "price": 200,
+      },
+    ],
+    "bids": Array [
+      Object {
+        "amount": 20,
+        "price": 119,
+      },
+      Object {
+        "amount": undefined,
+        "price": undefined,
+      },
+    ],
+    "depth": 2,
+    "exchange": "bitmex",
+    "grouping": undefined,
+    "interval": 1000,
+    "localTimestamp": 2019-08-01T00:00:00.132Z,
+    "name": "book_snapshot_2_1000ms",
+    "symbol": "XBTUSD",
+    "timestamp": 2019-08-01T00:00:00.132Z,
+    "type": "book_snapshot",
+  },
+  Object {
+    "asks": Array [
+      Object {
+        "amount": 1,
+        "price": 120,
+      },
     ],
     "bids": Array [
       Object {
@@ -219078,37 +219109,6 @@ Array [
     "symbol": "XBTUSD",
     "timestamp": 2019-08-01T00:00:10.132Z,
     "type": "book_change",
-  },
-  Object {
-    "asks": Array [
-      Object {
-        "amount": 1,
-        "price": 120,
-      },
-      Object {
-        "amount": 20,
-        "price": 200,
-      },
-    ],
-    "bids": Array [
-      Object {
-        "amount": 20,
-        "price": 119,
-      },
-      Object {
-        "amount": undefined,
-        "price": undefined,
-      },
-    ],
-    "depth": 2,
-    "exchange": "bitmex",
-    "grouping": undefined,
-    "interval": 1000,
-    "localTimestamp": 2019-08-01T00:00:10.132Z,
-    "name": "book_snapshot_2_1000ms",
-    "symbol": "XBTUSD",
-    "timestamp": 2019-08-01T00:00:01.000Z,
-    "type": "book_snapshot",
   },
   Object {
     "asks": Array [
