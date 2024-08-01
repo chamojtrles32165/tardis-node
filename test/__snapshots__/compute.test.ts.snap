@@ -218908,3 +218908,62 @@ Array [
   },
 ]
 `;
+
+exports[`compute(messages, types) should produce correct trade bars based on provided messages 1`] = `
+Array [
+  Object {
+    "amount": 1273,
+    "exchange": "dydx",
+    "id": undefined,
+    "localTimestamp": 2024-06-23T03:06:00.158Z,
+    "price": 0.3394,
+    "side": "buy",
+    "symbol": "CRV-USD",
+    "timestamp": 2024-06-23T03:05:59.988Z,
+    "type": "trade",
+  },
+  Object {
+    "amount": 65,
+    "exchange": "dydx",
+    "id": undefined,
+    "localTimestamp": 2024-06-23T03:06:00.173Z,
+    "price": 0.3387,
+    "side": "buy",
+    "symbol": "CRV-USD",
+    "timestamp": 2024-06-23T03:05:59.981Z,
+    "type": "trade",
+  },
+  Object {
+    "amount": 65,
+    "exchange": "dydx",
+    "id": undefined,
+    "localTimestamp": 2024-06-23T03:06:02.173Z,
+    "price": 0.3387,
+    "side": "buy",
+    "symbol": "CRV-USD",
+    "timestamp": 2024-06-23T03:06:01.981Z,
+    "type": "trade",
+  },
+  Object {
+    "buyVolume": 1338,
+    "close": 0.3394,
+    "closeTimestamp": 2024-06-23T03:05:59.988Z,
+    "exchange": "dydx",
+    "high": 0.3394,
+    "interval": 60000,
+    "kind": "time",
+    "localTimestamp": 2024-06-23T03:06:02.173Z,
+    "low": 0.3387,
+    "name": "trade_bar_1_minute",
+    "open": 0.3394,
+    "openTimestamp": 2024-06-23T03:05:59.988Z,
+    "sellVolume": 0,
+    "symbol": "CRV-USD",
+    "timestamp": 2024-06-23T03:06:00.000Z,
+    "trades": 2,
+    "type": "trade_bar",
+    "volume": 1338,
+    "vwap": 0.3393659940209267,
+  },
+]
+`;
